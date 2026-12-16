@@ -4,359 +4,759 @@ title: '4.5.1. Guida utente: flusso di immagini automatizzato'
 sidebar_position: 14
 slug: /content-creation-flows/user-guide-automated-image-flow
 description: >-
-  Il flusso di immagini è uno strumento professionale progettato per la generazione di massa e
-  la sincronizzazione delle immagini dei prodotti tramite IA. Configurando un flusso una sola volta,
-  Lei crea
+  Crei immagini prodotto con l'IA per molti prodotti insieme. Configuri un Image
+  Flow in sei passaggi, lo testi su prodotti reali, lo avvii e controlli ogni
+  immagine prima che vada al Suo negozio.
 ---
 
-**Il flusso di immagini** è uno strumento professionale progettato per la generazione di massa e la sincronizzazione delle immagini dei prodotti tramite IA. Configurando un flusso una sola volta, Lei crea un sistema autonomo che elabora migliaia di prodotti, compresi i nuovi articoli che verranno aggiunti in futuro al Suo negozio, grazie al filtraggio dinamico basato su condizioni.
+**Image Flow** crea immagini prodotto con l'IA per molti prodotti insieme. Configuri un Flow una sola volta e lo testi su alcuni prodotti reali. Poi Fozzels elabora tutta la Sua selezione. Anche i nuovi prodotti che in futuro soddisfano le Sue condizioni vengono inclusi.
 
-> **Importante:** Le consigliamo vivamente di **non attivare** il flusso (mantenendo l'interruttore "Flusso attivo" su **OFF**) finché non avrà completato tutte le configurazioni e testato le Sue impostazioni.
+Un nuovo Image Flow si configura in una procedura guidata con sei passaggi:
 
-## 1\. Creazione di un nuovo flusso di immagini (scheda 1)
+1. **Negozio**: integrazione, sito web e vista negozio
+2. **Che tipo di immagine?**: tipo di immagine, modello di IA e sfondo
+3. **Prodotti**: selezione, preset e foto del prodotto
+4. **Arricchisca l'immagine**: stile, altre immagini, regole e prompt
+5. **Test**: provi il Flow su prodotti reali
+6. **Avvio**: verifichi e avvii
 
-Questa scheda gestisce l'identità di base e la connessione della Sua automazione. Esistono due modi principali per avviare un nuovo flusso:
+Il pannello a sinistra mostra tutti i passaggi. Così sa sempre dove si trova e che cosa viene dopo.
 
--   **Opzione A: tramite il menu Flussi di immagini** - Vada alla sezione **Flussi di immagini** nella barra di navigazione superiore e faccia clic sul pulsante **Nuovo flusso di immagini**. Selezioni in sequenza l'integrazione, il sito web e il negozio dai menu a discesa.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/aGysMRzpl5ijAiHFUH5TFnasSdIEP1py9w.png)
+:::note
+Nulla va al Suo negozio senza la Sua approvazione. Ogni immagine attende prima il Suo OK.
+:::
 
--   **Opzione B: dal catalogo prodotti** - Nella sezione **Catalogo → Prodotti**, filtri i prodotti che desidera elaborare, li selezioni e faccia clic su **Azioni → Crea flusso di immagini**. Questo metodo è più rapido, poiché precompila automaticamente il contesto del negozio e della selezione dei prodotti.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/WVP7KcJNwsPTLqIzLSQQwGsAoBCdxAdqLg.png)
+## Passaggio 1. Negozio
 
-**Passaggi essenziali:**
+Vada su **Flussi di immagini** e clicchi su **Create a new flow**. Si apre la procedura guidata.
 
-1.  **Assegni un nome al flusso:** dia al Suo flusso un nome chiaro e descrittivo (ad es. "Abiti estivi 2026 - Gemini Pro").
+Nel primo passaggio sceglie a che cosa servono le immagini. Tutto ciò che imposta dopo vale per questa combinazione.
 
-2.  **Salvi i progressi:** qualsiasi modifica al nome del flusso o alla selezione del negozio deve essere confermata facendo clic sul pulsante **Invia** in fondo alla pagina.
+1. Selezioni l'**Integrazione**: il Suo negozio o PIM.
+2. Selezioni il **Sito web**. Questo campo è disponibile dopo che ha selezionato un'integrazione.
+3. Selezioni la **Vista negozio (lingua)**. Questo campo è disponibile dopo che ha selezionato un sito web.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/XUm-rzBUqRa_mFIUflBlrrZlaYzDnRHgMw.png)
+![Passaggio 1, Negozio: i campi Integrazione, Sito web e Vista negozio](/img/kb/content-creation-flows/user-guide-automated-image-flow/01-store.jpg)
 
-## 2. Configurazione IA (scheda 2)
+Una barra di conferma mostra poi la Sua selezione e il numero di prodotti in quella vista negozio. Per esempio: *Fozzels test website › Netherlands › fr · 16 prodotti*.
 
-In questa scheda definisce l'"intelligenza" e il risultato visivo della generazione. Le impostazioni variano in modo significativo a seconda del provider scelto.
+![Passaggio 1, Negozio: la barra di conferma con la vista negozio selezionata e il numero di prodotti](/img/kb/content-creation-flows/user-guide-automated-image-flow/02-store-selected.jpg)
 
-### OpenAI | ChatGPT
+Clicchi su **Avanti: che tipo di immagine?** per continuare. Il pulsante è attivo solo quando ha selezionato l'integrazione, il sito web e la vista negozio.
 
-Selezionando il modello **GPT Image 1**, ha accesso ai seguenti parametri:
+:::note
+Il Suo negozio non è nell'elenco? Lo colleghi prima in **Integrazioni**, poi apra di nuovo la procedura guidata.
+:::
 
--   **Qualità**: selezioni la qualità di generazione preferita dal menu a discesa (**Automatica, Alta, Media o Bassa**).
+## Passaggio 2. Che tipo di immagine?
 
--   **Dimensione immagine**: scelga il formato desiderato dal menu a discesa (**Automatico, Quadrato, Orizzontale o Verticale**). Nota: una griglia interattiva per GPT sarà disponibile a breve.
+In questo passaggio decide che cosa crea Fozzels: il tipo di immagine, il modello di IA, la dimensione e lo sfondo. In alto vede la vista negozio del passaggio 1 e il suo numero di prodotti.
 
--   **Numero di immagini**: può generare **da 1 a 4 varianti** per ogni prodotto in una singola esecuzione, ottenendo così più opzioni per la revisione manuale.
+:::tip
+Usi un profilo del brand per risparmiare tempo. Clicchi su **Carichi profilo del brand** per compilare modello, dimensione, sfondo, preset, stile e regole da un profilo salvato. Clicchi su **Salvi come profilo del brand** per conservare le impostazioni attuali per i Suoi prossimi Flow.
+:::
 
--   **Limiti tecnici**: la dimensione massima del file di input per GPT è di **50 MB**.
+### Scelga il tipo di immagine
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/6Id3aPkXYEb0MEhxve0-510480uvgB2VrA.png)
+Ogni scheda mostra un esempio prima e dopo. La Sua scelta determina quali blocchi vede nel passaggio 4 e quale dimensione suggerisce Fozzels.
 
-### ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/5NYWCV_4Lb3wxJ4MwkVOe96Mk4o5LU4NVg.png)![](/img/kb/content-creation-flows/user-guide-automated-image-flow/oiDXnZOLp3NVu3waNL4ZREtyriHjNEvGgQ.png)![](/img/kb/content-creation-flows/user-guide-automated-image-flow/eQxo8gJitU9Q5Zp7y3BE4FljSNrHhgqITw.png)Google | Gemini
+- **Cambia sfondo**: il prodotto resta uguale. Cambia solo lo sfondo.
+- **Packshot**: un'immagine pulita del prodotto, frontale, su uno sfondo semplice.
+- **Lifestyle o atmosfera**: il prodotto in un ambiente adatto al Suo marchio.
+- **Packshot su modello AI**: da un flat lay, un ghost mannequin o un packshot a un modello che indossa il prodotto.
+- **Dettaglio o primo piano**: zoom su tessuto, chiusura, logo o finitura.
+- **Variante colore**: la stessa immagine in un altro colore degli attributi del Suo prodotto.
+- **Social o banner**: un'immagine verticale o larga con spazio per il testo.
+- **Altro**: descriva Lei che cosa vuole, oppure usi una foto di esempio nel passaggio 4.
 
-I modelli Gemini utilizzano una griglia interattiva **Formato di output** per un controllo preciso dei risultati.
+![Passaggio 2: le schede con i tipi di immagine](/img/kb/content-creation-flows/user-guide-automated-image-flow/03-kinds-of-image.jpg)
 
--   **Modelli disponibili**: scelga tra **Gemini 2.5 Flash (Nano Banana)**, **Gemini 3 Pro (Nano Banana Pro)** e **Gemini 3.1 Flash (Nano Banana 2)**.
+### Scelga il modello di IA
 
--   **Numero di immagini**: per tutti i modelli Gemini questo valore è fisso a **1** (il campo è disattivato), poiché generano un'immagine ottimizzata per ogni richiesta.
+Il modello determina il dettaglio, la fedeltà dei colori e il prezzo per immagine. Fozzels ha già selezionato l'opzione consigliata. Può cambiare il modello in seguito, senza configurare di nuovo il Suo Flow.
 
--   **Limiti tecnici**: la dimensione massima del file di input è di **7–10 MB**.
+- **Veloce ed economico**: adatto a sfondi e packshot in grandi volumi.
+- **Standard** (consigliato): affidabile per immagini lifestyle e d'atmosfera. Mantiene intatti loghi ed etichette.
+- **Qualità massima**: per immagini hero, prove virtuali e primi piani in cui ogni dettaglio conta. Fino a 4K.
+- **Scelta Sua**: selezioni Lei un fornitore (OpenAI, xAI, Alibaba Cloud o Google Gemini) e uno dei suoi modelli.
 
--   **Virtual Try-On**: un modello specializzato per la moda.
-**Nota:** per questo modello la griglia di output è disattivata, poiché il sistema utilizza automaticamente un formato fisso e ottimizzato per garantire una vestibilità realistica dei capi.
+Ogni scheda mostra il modello, la sua qualità e velocità, il suo prezzo e quante immagini di riferimento accetta.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/Ydm8oxLyvSgZ7H_x5R1Uf0kb_u7RxmIXRw.png)
+![Passaggio 2: le schede dei modelli di IA e l'elenco dei fornitori](/img/kb/content-creation-flows/user-guide-automated-image-flow/04-ai-model.jpg)
 
-#### **Come utilizzare la griglia del formato di output (solo Gemini)**
+### Scelga la dimensione
 
-La griglia Le consente di definire la "forma" esatta e la qualità delle immagini generate:
+In **Dove utilizzerà l'immagine?**, selezioni **Pagina prodotto**, **Pagina prodotto, verticale**, **Social**, **Banner** o **Altro**. Fozzels imposta poi le proporzioni e la risoluzione adatte.
 
-1.  **Selezioni le proporzioni:** nella colonna di sinistra, scelga un rapporto (ad es. **1:1 Quadrato** per le schede prodotto, **3:4 Verticale** per la moda o **16:9 Orizzontale** per i banner).
+Può anche selezionarle Lei:
 
-2.  **Selezioni la risoluzione (qualità):** scelga una colonna in base alle capacità del modello (**1K, 2K o 4K**). Faccia clic sulla cella della risoluzione specifica (ad es. **1024x1024**).
+- **Proporzioni**: formati quadrati, orizzontali o verticali, come 1:1, 4:3, 16:9 o 3:4.
+- **Risoluzione**: per esempio 1K o 2K.
 
-3.  **Conferma visiva:** nella cella selezionata compare un segno di spunta verde. Controlli il pannello **Anteprima** a destra per vedere la forma della cornice, le dimensioni esatte in pixel e i **token stimati** (costo stimato) della generazione.
+I formati e le risoluzioni disponibili dipendono dal modello di IA. L'**Anteprima** a destra mostra la forma, la risoluzione in pixel e la dimensione stimata del file.
 
-4.  **Compatibilità:** le celle contrassegnate come "Non supportato" non sono disponibili per il modello selezionato.
+### Scelga lo sfondo
 
-**⚠️ Promemoria:** si assicuri di fare clic sul pulsante **Salva** dopo aver selezionato il modello e le impostazioni di output, per memorizzare queste preferenze. Il Suo flusso non applicherà queste modifiche se non vengono salvate.
+Attivi **Quale sfondo?** per dare a ogni immagine lo stesso colore di sfondo.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/gkfM9PdTV36LEV-UL7SN9obfvD3AOKt7_Q.png)
+- Selezioni un colore standard, come Bianco puro, Grigio chiaro o Crema, oppure selezioni uno sfondo trasparente.
+- Per usare un colore Suo, clicchi sul selettore del colore.
+- Per aggiungere un'ombra morbida sotto il prodotto, selezioni **Mantenere un'ombra morbida sotto il prodotto**.
 
-## 3. Selezione del flusso e prompt (scheda 3)
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/H3B5OOvEGyTufKlUAsFd_uzfwAVXLbVcEA.png)
+Quando lo sfondo è disattivato, lo determinano il tipo di immagine e la scena che sceglie in seguito.
 
-Questa scheda è il cuore della Sua creazione di contenuti. Il primo e più importante passaggio è la configurazione dei Suoi **preset**.
+![Passaggio 2: dimensione, sfondo e nome del Flow](/img/kb/content-creation-flows/user-guide-automated-image-flow/05-size-background-and-flow-name.jpg)
 
-### **Sezione: Seleziona preset**
+### Dia un nome al Suo Flow
 
-I preset sono immagini di riferimento visive che fungono da istruzioni per l'IA. Definiscono lo stile generale, l'illuminazione e il contesto per **ogni** prodotto elaborato all'interno di questo flusso.
+Fozzels suggerisce un nome in base alle Sue scelte, per esempio *My Packshot · Main Website · en_US*. Lo cambi in un nome che riconoscerà nella Sua panoramica. Per riavere il nome suggerito, clicchi su **Ripristina suggerimento**.
 
-> **La regola d'oro: universalità** Poiché un unico set di preset viene utilizzato per un intero gruppo di prodotti (ad es. centinaia di abiti o tutte le calzature), le Sue scelte devono essere **UNIVERSALI**.
->
-> -   _Esempio:_ se aggiunge un preset **Prodotto** che mostra uno specifico SKU blu, l'IA potrebbe erroneamente tentare di aggiungere dettagli blu a ogni altro articolo del flusso. Scelga solo riferimenti adatti all'intera categoria di prodotti che sta elaborando.
->
+Clicchi su **Avanti: scelga i prodotti** per continuare. Clicchi su **Indietro** per tornare al passaggio 1.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/FJlYttezkuyQFvSp16LDTSwFhOa5MFopmw.png)
+## Passaggio 3. Prodotti
 
-#### 1\. Limiti e capacità
+In questo passaggio sceglie quali prodotti ricevono nuove immagini, quali preset usa l'IA e da quali foto del prodotto parte.
 
-Nella parte superiore del blocco vedrà un contatore (ad es. **8/13**).
+### Per quali prodotti?
 
--   **Capacità massima:** dipende dal modello IA scelto (ad es. fino a **14** per Gemini Pro e Gemini 3.1 Flash).
+Se non aggiunge condizioni, il Flow include tutti i prodotti della vista negozio. Aggiunga condizioni per restringere la selezione. Per esempio, selezioni una categoria, un marchio, un elenco di SKU o solo i prodotti con un campo vuoto.
 
--   **Composizione:** uno slot è sempre riservato all'immagine principale del prodotto in elaborazione; gli slot rimanenti sono destinati ai Suoi preset universali.
+- **Aggiungi condizione**: scelga un campo, un operatore (per esempio *è uno tra*) e un valore.
+- **Aggiungi gruppo di condizioni**: unisca più condizioni in un gruppo.
+- **Set di filtri**: usi un insieme di condizioni salvato.
+- **Tutte le condizioni / Una qualsiasi condizione**: includa un prodotto se soddisfa tutte le condizioni, oppure se ne soddisfa almeno una.
 
-#### **2\. Tipi di preset e ricerca nella libreria**
+Sotto le condizioni vede quanti prodotti corrispondono. Per esempio: *Un prodotto partecipa se soddisfa tutte le condizioni. 1 prodotto corrisponde*.
 
-Faccia clic sul pulsante **"Aggiungi preset"** per scegliere un tipo. Utilizzi il **sistema di filtri** per trovare rapidamente ciò che Le serve:
+![Passaggio 3: le condizioni e il blocco Sfoglia prodotti](/img/kb/content-creation-flows/user-guide-automated-image-flow/06-conditions-and-browse-products.jpg)
 
--   **Modello:** definisce la posa e l'aspetto della persona che indossa i Suoi prodotti. Filtri la libreria per genere, età o etnia per trovare un look che rappresenti il Suo marchio.
+### Sfoglia prodotti (facoltativo)
 
--   **Scena:** determina l'ambientazione (ad es. Studio, Strada, Interni). Utilizzi i filtri per categoria per trovare uno sfondo che si adatti all'intera gamma dei Suoi prodotti.
+**Sfoglia prodotti** mostra i prodotti che soddisfano le Sue condizioni. Qui può fare quanto segue:
 
--   **Prodotto (angolazioni aggiuntive):** aiuta l'IA a comprendere articoli complessi (ad es. la texture di un tessuto o la suola di una scarpa).
+- **Cercare** un prodotto per nome.
+- **Selezionare prodotti** per escluderli, o per usare solo i prodotti selezionati.
+- **Selezionare una foto di origine diversa per un prodotto.**
 
--   **Ricerca:** utilizzi il filtro del catalogo (che funziona esattamente come la sezione principale **Catalogo**) per cercare per titolo, SKU o categoria.
+Per selezionare una foto di origine diversa:
 
--   **Selezione dell'immagine:** una volta trovato un prodotto rappresentativo, può selezionare **qualsiasi sua immagine** (ad es. una vista posteriore o un primo piano). È sufficiente contrassegnare l'immagine desiderata con un **segno di spunta verde** e salvare.
+1. Clicchi sulla foto del prodotto. La finestra **Seleziona immagine** mostra tutte le foto di quel prodotto.
+2. Selezioni le foto che l'IA deve usare.
+3. Clicchi su **Salva**.
 
--   **Immagine:** utilizzata per texture, loghi o elementi specifici del marchio.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/UBYhntqBETFRErz_N1DJPPrNu8VI8_uh-A.png)
+La finestra mostra anche quante foto per prodotto accetta il modello di IA. Per esempio: *Il modello del flusso accetta fino a 5 foto per prodotto oltre ai preset*. Questo limite dipende dal modello di IA che ha scelto nel passaggio 2.
 
-#### 3\. Caricamento dei propri asset (+ Aggiungi)
+![La finestra Seleziona immagine con tutte le foto di un prodotto](/img/kb/content-creation-flows/user-guide-automated-image-flow/07-select-image-per-product.png)
 
-Se carica una Sua immagine (per i tipi Modello, Scena o Immagine) tramite il pulsante **\+ Aggiungi**, deve assegnare dei **valori di filtro** a quel file.
+:::tip
+Selezioni le foto per singolo prodotto quando solo pochi prodotti richiedono una foto diversa. Per molti prodotti insieme, usi **Quali foto del prodotto usa l'IA?** più sotto.
+:::
 
--   Assegnando dei tag al file caricato (ad es. specificando il tipo di scena o il genere del modello), il sistema indicizza il file. In questo modo potrà trovare e riutilizzare istantaneamente i Suoi asset personalizzati nei flussi futuri tramite la Sua libreria privata.
+### Scena e modello (dai Suoi preset)
 
-#### **4\. Eliminazione e finalizzazione**
+I preset mantengono le Sue immagini coerenti in tutti i prodotti. Clicchi su **Aggiungi preset** e scelga il tipo di preset:
 
--   Per rimuovere un riferimento, faccia clic sull'**icona del cestino** sulla scheda del preset.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/i37UkovmY_SDzeW_4IjJEJGW6g7337yjEg.png)
+- **Modello**: una persona che indossa o tiene in mano il prodotto.
+- **Scena**: un ambiente o uno sfondo.
+- **Prodotto**: un altro prodotto da mostrare accanto al Suo.
+- **Immagine**: un'immagine della Sua libreria multimediale, per esempio il Suo logo.
+- **Contenuti generati**: un'immagine che ha creato in precedenza con Fozzels.
 
--   **Importante:** dopo aver aggiunto o rimosso dei preset, **DEVE** fare clic sul pulsante **Salva** in fondo alla pagina. L'assistente IA non riconoscerà il set di riferimenti aggiornato finché le modifiche non saranno salvate.
+![Il menu Aggiungi preset con i tipi di preset](/img/kb/content-creation-flows/user-guide-automated-image-flow/08-add-preset.png)
 
-### **Sezione: Filtra e seleziona prodotti**
+Selezioni un preset salvato dalla Sua libreria, oppure ne crei uno nuovo:
 
-Questa sezione Le consente di definire con precisione l'elenco degli articoli per i quali l'IA genererà nuove immagini.
+1. Inserisca un **Nome**.
+2. Selezioni il **Tipo**: che cosa mostra l'immagine, per esempio un modello, uno sfondo o una foto del prodotto.
+3. Carichi il file in **Media**.
+4. Clicchi su **Salva**.
 
-> **❗ Importante:** per impostazione predefinita, quando viene creato un nuovo flusso, sono inclusi **TUTTI** i prodotti del Suo negozio. Il numero di prodotti mostrato nell'intestazione (**Filtra e seleziona prodotti - XX**) è dinamico e si aggiorna in tempo reale man mano che modifica le impostazioni.
+![La finestra Nuova immagine con i campi Nome, Tipo e Media](/img/kb/content-creation-flows/user-guide-automated-image-flow/09-new-image-preset.png)
 
-#### 1\. Schede prodotto e selezione delle immagini
+### Quali foto del prodotto usa l'IA?
 
-Il blocco mostra una griglia con le schede dei Suoi prodotti.
+L'IA usa sempre la **foto principale**. Per dare più dettagli all'IA, aggiunga altre foto della galleria del prodotto. Clicchi su **Foto 2**, **Foto 3** e così via. Una foto selezionata ha un segno di spunta blu. Clicchi di nuovo sulla foto per toglierla dalla selezione.
 
--   **Icona "Pila di immagini":** un'icona nell'angolo in alto a destra di una scheda indica che il prodotto ha più di un'immagine.
+La Sua scelta vale per **ogni prodotto del Flow**. Sotto ogni posizione vede quanti prodotti hanno una foto in quel punto, per esempio *1 di 1 hanno questa*. Se un prodotto non ha una foto in quella posizione, Fozzels usa le altre foto selezionate.
 
--   **Scelta dell'immagine di base:** faccia clic su una scheda prodotto per aprire il pop-up della galleria. Selezioni la foto più adatta da utilizzare come "Immagine di base" per la generazione (si tratta dello slot riservato inviato all'IA insieme ai Suoi preset).
+![Le foto del prodotto che usa l'IA, con le foto 2, 5 e 6 selezionate](/img/kb/content-creation-flows/user-guide-automated-image-flow/10-product-photos-the-ai-uses.png)
 
--   Per impostazione predefinita, il sistema utilizza la **prima** immagine del Suo catalogo.
+**Esempio:** il Suo Flow ha 100 prodotti e ogni galleria ha lo stesso ordine. La foto 2 è sempre la vista frontale, la foto 3 è il retro e la foto 4 è un primo piano. Selezioni queste posizioni una sola volta, e l'IA usa le stesse viste per tutti i 100 prodotti.
 
--   Per cambiarla, è sufficiente selezionare un'altra foto e fare clic su **Salva** nel pop-up.
+:::note
+Ogni modello di IA ha un proprio numero massimo di foto per prodotto. Anche i Suoi preset contano per questo massimo. Se un prodotto ha troppe foto selezionate, Fozzels mostra un avviso e ignora le ultime.
+:::
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/BsDYOnyD0cPg_dl35r0HT6YgOmKmffLBWQ.png)
+Clicchi su **Avanti: arricchisca l'immagine** per continuare.
 
-#### 2\. Requisiti: prodotti con immagini
+## Passaggio 4. Arricchisca l'immagine
 
-I prodotti che **non hanno alcuna immagine** nel Suo database vengono automaticamente esclusi da questo blocco. La generazione con IA tramite i flussi richiede una base visiva per funzionare correttamente.
+Ora Fozzels sa che tipo di immagine vuole e quali foto del prodotto usare. In questo passaggio costruisce il Suo prompt con i blocchi. Dice all'IA che cosa deve mantenere, come appare l'immagine e se vuole altre immagini dalla stessa esecuzione.
 
-#### **3\. Utilizzo dei filtri (condizioni)**
+Ogni blocco ha un interruttore. Attivi un blocco per aggiungerlo al prompt. Lo disattivi per escluderlo. Tutti i blocchi sono facoltativi.
 
-Per selezionare un gruppo specifico di prodotti (ad es. solo gli "Abiti" di un determinato marchio), utilizzi il blocco dei filtri. La logica funziona esattamente come nella sezione principale **Catalogo**. Nel flusso rimarranno solo i prodotti che soddisfano questi criteri.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/c_yGlTAqTpbYt9K8gCiBwMDPPLqEkUbqUQ.png)
+### Cosa deve essere corretto
 
-#### **4\. Gestione manuale del set**
+Il prodotto stesso viene sempre dalla foto di origine. Qui sceglie che cos'altro l'IA deve riprodurre correttamente.
 
-Dopo aver applicato i filtri, può perfezionare ulteriormente l'elenco con i seguenti comandi:
+#### Attributi che l'immagine deve rispettare
 
--   ✅ **Escludi selezionati:** selezioni le caselle dei prodotti specifici che desidera rimuovere dal set corrente e faccia clic su questo pulsante.
+L'IA riceve questi campi del prodotto come dati di fatto. Così colore, materiale e vestibilità corrispondono a ciò che vende. Ogni prodotto riceve i propri valori.
 
--   ✅ **Includi solo selezionati:** selezioni i prodotti specifici che desidera mantenere; tutti gli altri verranno rimossi dal flusso.
+- Fozzels suggerisce campi per questo Flow, per esempio **Product Name**, **Categories** o **Pattern**.
+- Per togliere un campo che non è importante per l'immagine, clicchi su **×**. Un prompt con i soli campi importanti è più chiaro per l'IA.
+- Per aggiungere altri campi del prodotto, clicchi su **Aggiungi campi**.
+- La percentuale su ogni campo mostra quanti dei prodotti selezionati hanno un valore in quel campo.
+- La linea colorata mostra la stessa cosa: blu è compilato, giallo è compilato in parte e grigio è vuoto. Fozzels salta un campo vuoto per quel prodotto.
 
--   **Pulsante Aggiorna:** se commette un errore durante la selezione manuale, faccia clic su **Aggiorna**. Il set viene così riportato allo stato definito dai Suoi filtri, annullando qualsiasi azione manuale di "Escludi" o "Includi".
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/ekGLld7o3QbwkYFOEmsqTUrlioP8xJlXtA.png)
+#### Dettagli che devono corrispondere
 
-#### **5\. Sincronizzazione dinamica del catalogo**
+Selezioni i dettagli che l'IA deve copiare esattamente dalla foto di origine: stessa forma, posizione, dimensione e testo. I suggerimenti sono **Logo**, **Etichetta**, **Stampa o motivo**, **Cerniera e bottoni** e **Cuciture e punti**.
 
-I flussi di immagini seguono le stesse regole dei flussi di contenuto:
+![Passaggio 4: i blocchi di Cosa deve essere corretto con attributi e dettagli](/img/kb/content-creation-flows/user-guide-automated-image-flow/11-what-must-be-right.jpg)
 
--   Il set di prodotti viene aggiornato dopo ogni sincronizzazione giornaliera del pool.
+Per aggiungere un dettaglio che non è nell'elenco:
 
--   Ciò significa che, se aggiunge al Suo negozio un nuovo prodotto che corrisponde ai filtri impostati nel flusso, questo verrà **automaticamente** aggiunto alla coda di generazione il giorno successivo.
+1. Clicchi su **Aggiungi** sotto i suggerimenti.
+2. Descriva il dettaglio, per esempio *ricamo sul petto*.
+3. Clicchi su **Aggiungi**.
 
-* * *
+![La finestra Aggiunga un dettaglio personale](/img/kb/content-creation-flows/user-guide-automated-image-flow/12-add-your-own-detail.png)
 
-**⚠️ Promemoria:** controlli sempre il numero finale di prodotti prima di salvare il flusso, per assicurarsi di non aver accidentalmente selezionato l'intero negozio anziché una categoria specifica.
+### Aspetto dell'immagine
 
-### Sezione: Editor dei prompt
+Questi blocchi impostano lo stile e la composizione. Fozzels ricorda ciò che imposta qui per i Suoi prossimi Flow.
 
-Il prompt è l'insieme finale di istruzioni che invia all'IA. Nel flusso di immagini, l'editor dei prompt utilizza la stessa logica avanzata del flusso di contenuto, consentendo di creare descrizioni visive di alta qualità su larga scala.
+#### Lo stile del Suo marchio
 
-#### **1\. Il principio dell'universalità**
+Questo blocco imposta la luce, i colori e l'atmosfera. Scelga uno stile pronto: **Caldo e naturale**, **Pulito e luminoso**, **Scuro e suggestivo**, **Pastello morbido** o **Editoriale**. Può anche descrivere lo stile con parole Sue, per esempio *luce mattutina morbida, verdi tenui*. Lo imposti una volta, e i Suoi prossimi Flow partono da qui.
 
-Poiché questo prompt verrà applicato a ogni singolo articolo del Suo flusso, deve essere **IL PIÙ UNIVERSALE POSSIBILE**.
+#### Posizione e spazio intorno al prodotto
 
--   Eviti di descrivere manualmente colori o texture specifici (ad es. non scriva "un abito di seta rosso").
+Questo blocco imposta dove si trova il prodotto nell'immagine. Senza questo blocco decide l'IA.
 
--   Sfrutti invece gli **attributi dinamici** per garantire che l'IA identifichi con precisione le caratteristiche uniche di ciascun prodotto specifico.
+- **Centrato, con spazio intorno**
+- **Riempie l'inquadratura**
+- **A sinistra, spazio a destra per il testo**
+- **Hero: angolo basso, grande**
 
-#### **2\. Utilizzo degli attributi dinamici (trascinamento)**
+Attivi **Spazio esatto intorno al prodotto** per dare a ogni immagine lo stesso margine su ogni lato:
 
-A destra dell'editor troverà un elenco degli **attributi** disponibili (ad es. `Color`, `Material`, `Brand`, `Product Type`).
+- **5%**: poco spazio bianco. Il prodotto riempie l'immagine. Adatto ai prodotti piccoli.
+- **10%**: un margine equilibrato. Adatto alla maggior parte dei negozi.
+- **15%**: più respiro intorno al prodotto. Adatto ai prodotti con molti dettagli.
+- **20%**: molto spazio bianco. Adatto ai negozi lifestyle e ai prodotti con forme molto diverse.
 
--   **Come funziona:** è sufficiente trascinare un attributo dall'elenco e rilasciarlo direttamente nel testo.
+**Perché è importante:** l'IA crea ogni immagine in modo un po' diverso. Dopo, Fozzels misura ogni immagine. Così la vista frontale, la vista posteriore e ogni prodotto hanno la stessa dimensione nel Suo negozio.
 
--   **Guida dettagliata:** può leggere di più sul funzionamento e sulle funzionalità dell'editor con trascinamento qui ....
+:::note
+- Fozzels addebita lo spazio esatto come un ridimensionamento.
+- Lo spazio esatto funziona solo con uno sfondo a tinta unita del passaggio 2. Uno sfondo sfumato non ha un unico colore da misurare.
+:::
 
--   **Risultato:** quando il flusso viene eseguito, il sistema sostituisce automaticamente l'attributo (ad es. **Colore**) con il valore effettivo di ciascuna scheda prodotto. In questo modo un abito blu viene generato blu e una giacca di pelle viene resa con una texture realistica della pelle.
+![I blocchi di Aspetto dell'immagine con stile del marchio, posizione e spazio esatto](/img/kb/content-creation-flows/user-guide-automated-image-flow/13-what-the-image-looks-like.jpg)
 
-#### **3\. Modelli e riutilizzabilità**
+### Altre immagini dalla stessa esecuzione
 
-Per velocizzare il flusso di lavoro, utilizzi la funzione **Modelli** situata in fondo all'editor:
+Di norma un Flow crea **un'immagine per prodotto**. Con questi blocchi ne crea di più: altre angolazioni o pose, e altri sfondi.
 
--   **Salva come modello:** una volta creato un prompt perfetto che funziona bene per una categoria specifica, lo salvi per un uso futuro.
+:::warning
+Controlli il numero di immagini prima di continuare. Ogni angolazione, posa o scena in più è un'**immagine separata**, e Fozzels addebita ciascuna. **Non è un collage** di più viste in una sola immagine. Inoltre Lei controlla e approva ogni immagine separatamente.
+:::
 
--   **Carica:** importi rapidamente i modelli esistenti in nuovi flussi per mantenere la coerenza visiva in tutto il Suo negozio.
+#### Angolazioni e pose
 
-#### **4\. Attributi (se compilati)**
+Mostri lo stesso prodotto da più angolazioni, oppure lo stesso modello con lo stesso outfit in più pose:
 
-Passi alla scheda **Attributi (se compilati)** per vedere esattamente quali dati sono attualmente disponibili per il set di prodotti selezionato. Ciò aiuta a evitare l'uso di tag vuoti che potrebbero portare a risultati dell'IA incoerenti.
+- **Frontale**: l'immagine di base
+- **Posteriore**: funziona anche senza una foto del retro
+- **Laterale**: profilo, sinistra o destra
+- **Tre quarti**: fronte e lato insieme
+- **Dall'alto**: vista dall'alto, mostra la forma
+- **Dettaglio ravvicinato**: logo, chiusura, tessuto
+- **Aperto o dispiegato**: dove possibile
+- **Disteso**: in piano su una superficie
+- **Camminata**: un modello in movimento
+- **Seduto**: un modello seduto
 
-* * *
+**L'ordine delle immagini è fisso.** Fozzels crea le immagini e le mette nel Suo negozio nell'ordine dei riquadri, da Frontale a Seduto. L'ordine in cui seleziona i riquadri non conta. Il primo riquadro selezionato nell'elenco è l'immagine di base. Ogni altro riquadro selezionato è un'immagine in più nello stesso stile. Le Sue angolazioni e pose personali vengono dopo questi riquadri.
 
-**Consiglio da esperti:** un prompt universale di alta qualità dovrebbe descrivere l'**ambientazione, l'illuminazione e l'atmosfera** definite dai Suoi preset, lasciando i **dettagli specifici del prodotto** agli attributi dinamici.
+![I riquadri Angolazioni e pose](/img/kb/content-creation-flows/user-guide-automated-image-flow/14-angles-and-poses.png)
 
-**⚠️ Passaggio finale per la scheda 3:** dopo aver finalizzato il prompt, faccia clic sul pulsante **Salva**. Questa azione collega i Suoi preset, la selezione dei prodotti e le istruzioni del prompt in un'unica automazione funzionante.
+:::note
+Se nessuna foto di origine mostra il retro, l'IA lo ricava dal davanti e dai dati del prodotto. Controlli con attenzione queste immagini nel test.
+:::
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/9UcxVcuz2XFcQkCC4qSqfhHb7P0EZOtl3w.png)
+Per aggiungere un'angolazione o una posa Sua:
 
-## **4\. Automazione (scheda 4)**
+1. Clicchi su **Aggiunga un'angolazione o una posa personale**.
+2. Inserisca un **Nome**: una breve etichetta per il riquadro, fino a 60 caratteri.
+3. Inserisca una **Descrizione per l'IA**, fino a 200 caratteri. Descriva la posa, l'angolazione della fotocamera e l'ambientazione. Per esempio: *il modello appoggiato a un muro, che guarda oltre la spalla*.
+4. Clicchi su **Aggiungi**.
 
-La scheda **Automazione** funge da "torre di controllo" del Suo flusso. Qui definisce il ritmo di creazione dei contenuti, gestisce le politiche di pubblicazione e avvia ufficialmente il processo di generazione.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/FYJ_qkFMdxjFIhXpgfz3GkHZs7AhNpgpwA.png)
+La Sua angolazione aggiunge un'immagine in più per prodotto.
 
-### **1\. Limiti di elaborazione giornalieri**
+![La finestra Aggiunga un'angolazione o una posa personale](/img/kb/content-creation-flows/user-guide-automated-image-flow/15-add-your-own-angle-or-pose.png)
 
--   **Numero di immagini da elaborare al giorno**: questo campo determina esattamente quanti prodotti del set selezionato verranno elaborati dall'IA ogni 24 ore.
+#### Scene aggiuntive
 
--   **Scopo**: Le consente di gestire il consumo di token e garantisce un'introduzione costante e gestibile dei nuovi contenuti visivi nel Suo negozio.
+Questo blocco crea di nuovo la stessa immagine su un altro sfondo. Ogni sfondo che seleziona è un'immagine in più.
 
-### **2\. Politica di automazione e sincronizzazione**
+- **Studio bianco**: pulito, per le pagine prodotto
+- **Studio grigio**: neutro, contrasto più morbido
+- **Lifestyle · soggiorno**: accogliente, interno caldo
 
--   **Strategia di conferma manuale**: per mantenere un'elevata qualità e consentire una supervisione umana, **la sincronizzazione completamente automatizzata con il Suo negozio è attualmente disattivata**.
+In **Applica a**, scelga **Solo la prima immagine** o **Tutte le angolazioni e pose**. La seconda opzione moltiplica il numero di immagini. Per esempio, 3 angolazioni su 2 scene aggiuntive danno 6 immagini in più per prodotto, quindi 9 immagini in totale.
 
--   **Flusso di lavoro**: mentre la **generazione** delle immagini avviene automaticamente in base alla Sua pianificazione, la **sincronizzazione** effettiva (caricamento) di queste immagini nel Suo negozio online (Shopify, Magento, ecc.) avviene solo dopo che le ha esaminate e approvate nell'**Elenco batch**.
+![Il blocco Scene aggiuntive e il blocco Regole](/img/kb/content-creation-flows/user-guide-automated-image-flow/16-extra-scenes-and-rules.jpg)
 
-### **3\. Attivazione e gestione del flusso**
+:::note
+Un Flow crea al massimo **10 immagini per prodotto**. Se seleziona più angolazioni e scene, Fozzels Le chiede di selezionarne meno.
+:::
 
--   **Interruttore Flusso attivo**: situato nell'angolo in alto a destra, questo interruttore attiva o disattiva l'intera logica di automazione di questo flusso.
+### Regole
 
--   **La regola del salvataggio**: qualsiasi modifica dello stato **Flusso attivo**, sia che lo stia attivando per la prima volta sia che stia disattivando un flusso vecchio, **DEVE** essere confermata facendo clic sul pulsante **Salva**. Se non salva, l'interruttore tornerà allo stato precedente e le modifiche non avranno effetto.
+Fozzels controlla ogni immagine in base a queste regole prima che l'immagine vada al Suo negozio.
 
-### **4\. Attivatori di esecuzione**
+Le **regole standard di Fozzels** sono attive in ogni nuovo Flow:
 
-Una volta attivato il flusso, ha due modi per avviare la generazione:
+- Prodotto, logo ed etichette esattamente come nella foto di partenza
+- Nessun testo, filigrana o logo extra
+- Nessun prodotto o persona extra, se non richiesti
+- Colore e materiale seguono i dati del prodotto
+- Il prodotto intero nell'immagine
+- Realistico: niente mani deformate o parti sospese
 
--   **Pianifica e chiudi**:
+Se una regola non è adatta alle Sue immagini, la deselezioni. Per aggiungere una regola, clicchi su **Aggiunga una regola personale** e la scriva, per esempio *mostrare sempre il prodotto di fronte*.
 
--   Questo pulsante pianifica l'esecuzione automatica del flusso.
+### Immagini per prodotto
 
--   **Tempistica**: la generazione non inizierà immediatamente; verrà avviata solo dopo la successiva **sincronizzazione giornaliera del pool di prodotti** (l'aggiornamento a livello di sistema del catalogo del Suo negozio).
+In fondo al passaggio vede tutte le immagini che il Flow crea per ogni prodotto. Per esempio, **Per prodotto questo flusso crea 4 immagini**: Frontale, Posteriore, Laterale e Dettaglio ravvicinato.
 
--   **Esegui ora**:
+Fozzels crea ogni immagine separatamente. Lei approva ogni immagine separatamente, e ognuna ha il proprio posto nel negozio. L'etichetta accanto a ogni immagine mostra il suo posto nella galleria del prodotto. I posti vengono dalle Sue impostazioni nel passaggio 6 e dalla Sua vista negozio.
 
--   Questo pulsante compare come opzione aggiuntiva una volta attivato il flusso.
+![L'elenco delle immagini che il Flow crea per prodotto, con il loro posto nella galleria](/img/kb/content-creation-flows/user-guide-automated-image-flow/17-images-per-product.png)
 
--   **Tempistica**: facendo clic su **Esegui ora** si salta l'attesa del pool giornaliero e la generazione viene avviata **immediatamente** per il limite del giorno corrente.
+### Il Suo prompt
 
--   _Nota_: un'esecuzione manuale viene conteggiata nella Sua quota giornaliera. L'esecuzione pianificata successiva avverrà il giorno seguente, dopo la sincronizzazione standard del pool.
+Tutti i blocchi che imposta si uniscono nell'editor **Prompt**. Ogni blocco è una parte separata con la propria etichetta. Esempi sono **Sfondo**, **Stile del marchio**, **Composizione e ritaglio**, **Angolazioni e pose** e **Regole immagine**. Per cambiare le impostazioni di un blocco, clicchi sulla sua icona a ingranaggio. Per togliere un blocco, clicchi su **×**.
 
-### **5\. Logica di generazione ed efficienza**
+Sotto i blocchi può aggiungere un testo Suo con altre istruzioni per l'IA. Fozzels compila per ogni prodotto le parole tra doppie parentesi graffe.
 
--   **Principio della generazione singola**: per evitare costi duplicati e dati ridondanti, l'IA genera una nuova immagine per un prodotto specifico **una sola volta** per flusso.
+Vicino all'editor trova:
 
--   Se per un prodotto è già stata generata correttamente un'immagine all'interno di questo flusso, il sistema lo salterà nei cicli successivi.
+- **Attributi**: tutti i campi del prodotto del Suo negozio. Li ordini (per esempio per *Più compilati*) o li cerchi, e aggiunga i campi che Le servono.
+- **Snippet**: parti di prompt salvate che può usare di nuovo.
+- **Anteprima**: il prompt con i dati di un prodotto reale.
+- **Modelli**: clicchi su **Salva come modello** per conservare questo prompt per altri Flow. Clicchi su **Carica** per partire da un prompt salvato.
 
--   **Rigenerazioni**: se non è soddisfatto di un risultato specifico, può avviare manualmente una "Rigenerazione" dalla sezione **Elenco batch**.
+#### Lo scriva Lei, o chieda all'Assistente AI
 
-### **6\. Elenco batch e disattivazione**
+Può scrivere il prompt da solo: scriva le Sue istruzioni, aggiunga attributi e inserisca i Suoi snippet. Così controlla ogni parola.
 
--   **Elenco batch**: faccia clic su questo pulsante per accedere al registro di produzione. Qui può monitorare lo stato dei Suoi "batch", visualizzare i risultati dell'IA ed eseguire la sincronizzazione finale con il Suo negozio.
+Può anche chiedere all'**Assistente AI**. L'assistente conosce ciò che ha impostato nei passaggi precedenti: il Flow, i blocchi nel Suo prompt, le regole, le angolazioni e lo sfondo. Il testo che scrive è adatto alle Sue impostazioni. Basta una breve richiesta con parole Sue, per esempio:
 
--   **Disattivazione**: se il flusso non è più pertinente o deve sospendere la produzione, porti l'interruttore **Flusso attivo** su "OFF" e faccia clic su **Salva**. In questo modo si interrompe immediatamente la pianificazione di ulteriori generazioni.
+> *Mi serve un prompt generale per un packshot di jeans, senza modello. Tieni conto delle pose e delle regole che sono già nel prompt.*
 
-**Promemoria finale**: si assicuri sempre che il **limite giornaliero** sia impostato correttamente prima di fare clic su **Salva**. Una volta attivato il flusso, il sistema inizierà a mettere in coda i prodotti da elaborare in base alle Sue impostazioni.
+L'assistente lascia i Suoi blocchi come sono e scrive il testo che viene dopo. Poi scelga uno di questi pulsanti:
 
-## Elenco batch
+- **Aggiungi**: aggiunge il testo alla fine del Suo prompt.
+- **Al cursore**: inserisce il testo nel punto in cui si trova il cursore.
+- **Sostituisci tutto**: sostituisce tutto il Suo prompt con il testo.
+- **Copia**: copia il testo negli appunti.
 
-L'**Elenco batch** è il Suo centro per il controllo qualità e la moderazione. Ogni esecuzione del flusso (automatica o manuale tramite il pulsante _Esegui ora_) crea una nuova voce batch nell'elenco a sinistra.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/LIJVpWk3sHHmcIRCOQIvCJACgNLRBBIHRw.png)
+In **Notes** l'assistente spiega di che cosa ha tenuto conto, per esempio delle Sue regole.
 
-### **1\. Navigazione e monitoraggio**
+![L'editor del prompt con l'Assistente AI](/img/kb/content-creation-flows/user-guide-automated-image-flow/18-prompt-editor-with-ai-assistant.jpg)
 
--   **Barra laterale dei batch**: il pannello di sinistra mostra tutte le esecuzioni organizzate per data e per numero di prodotti elaborati (`Count`).
+:::tip
+Legga il prompt prima di continuare. Vede il risultato nel passaggio successivo, quando testa il prompt su prodotti reali.
+:::
 
--   **Barra di avanzamento**: una scala a colori in alto a destra fornisce lo stato visivo del batch: verde per completato, giallo per in corso e grigio per in attesa.
+Clicchi su **Avanti: test su prodotti reali** per continuare.
 
--   **Aggiornamento automatico**: può attivare la funzione `Refresh every X s` per aggiornare automaticamente la pagina mentre l'IA sta elaborando.
+## Passaggio 5. Test
 
-### **2\. Lavorare con i risultati (Elenco completamenti immagini)**
+Prima dell'avvio, testi il Suo Flow su prodotti reali della Sua selezione. Per ogni prodotto vede la foto di origine accanto alle nuove immagini, una per ogni angolazione o scena. Così conosce il risultato prima che il Flow elabori tutto il Suo catalogo.
 
-La tabella principale a destra mostra i risultati per ciascun prodotto specifico:
+### Scelga i prodotti del test
 
--   **Miniatura**: la foto originale del prodotto utilizzata come base.
+In **Prodotti del test** vede i prodotti da testare. I prodotti che ha già testato vengono per primi. Per aggiungere un altro prodotto, cerchi nella Sua selezione per nome o SKU. Può testare fino a **10 prodotti**.
 
--   **SKU**: l'identificativo del prodotto con un link diretto alla relativa pagina nel pannello di amministrazione del Suo negozio.
+:::note
+- **Un test consuma token.** Quando Fozzels conosce il prezzo, lo mostra, per esempio *Testare un prodotto costa circa €0.32*.
+- **Le immagini di test restano Sue.** Fozzels aggiunge ogni immagine di test all'elenco dei lotti del Flow. Può approvarla e usarla nel Suo negozio, così non paga due volte per lo stesso prodotto.
+:::
 
--   **Risultati**: l'immagine generata. Passando il mouse sulla foto compaiono i pulsanti di azione rapida:
+![Passaggio 5: l'elenco dei prodotti del test](/img/kb/content-creation-flows/user-guide-automated-image-flow/19-test-products.jpg)
 
-    -   **Visualizza (icona a forma di occhio)**: apre la finestra di ispezione dettagliata.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/PExqbyx61jYHouA1Q6gS-Quy1Ea-rWQ9Iw.png)
+### Esegua il test
 
-    -   **Scarica (icona a forma di freccia)**: salva il file direttamente sul Suo dispositivo.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/a8L2H8t07YmOsC9exAXCkS0ORMRCAR9ANA.png)
+- Per testare un prodotto, clicchi su **Test** accanto al prodotto.
+- Per testare tutti i prodotti dell'elenco, clicchi su **Testa tutti**.
+- Per togliere un prodotto dall'elenco, clicchi su **×**.
 
-    -   **Sincronizza (icona del segno di spunta)**: invia istantaneamente questa specifica foto al Suo sito web.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/JnEq8veB5PUb88yklirTqpIJncbmCmtUNw.png)
+Mentre Fozzels crea le immagini, ogni riquadro mostra *Creazione immagine…*. Ogni riquadro ha il nome della sua angolazione o posa, per esempio **Frontale**, **Posteriore**, **Laterale** e **Dettaglio ravvicinato**. L'ordine è lo stesso del passaggio 4.
 
-### 3\. Ispezione e analisi (vista del completamento)
+Un contatore in cima alla finestra mostra i Suoi progressi, per esempio *1 di 1 testati*.
 
-Facendo clic su **Visualizza** si apre una finestra per la verifica finale:
+![Passaggio 5: Fozzels crea le immagini di test](/img/kb/content-creation-flows/user-guide-automated-image-flow/20-creating-images.jpg)
 
--   **Pannello di sinistra**: mostra il risultato finale di alta qualità.
+### Controlli i risultati
 
--   **Pannello di destra**: contiene una colonna con tutti i dati di input. La prima immagine è sempre la foto originale del prodotto, seguita da un elenco scorrevole di tutti i preset utilizzati (riferimenti di modelli, sfondi, ecc.).
+Quando le immagini sono pronte, confronti ciascuna con la foto di origine.
 
--   **Opzioni di completamento**: l'icona turchese a forma di "occhio" nella colonna `Actions` apre un pop-up con i metadati tecnici: il modello IA specifico, la risoluzione e il prompt finale completo con gli attributi dinamici già compilati.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/AgSQKU_4s6dTTRl2n8Uh7u8u__XcDx23FA.png)
+![I risultati del test: la foto di origine accanto alle nuove immagini](/img/kb/content-creation-flows/user-guide-automated-image-flow/21-test-results.jpg)
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/fy3a6eQD7I0VTvO9a0bMe2FSSrBLMGe4_A.png)
+Sotto ogni immagine trova tre pulsanti:
 
-### 4\. Modifiche e rigenerazione
+- **Crea di nuovo** (freccia circolare): crea di nuovo questa immagine.
+- **Approva** (✓): l'immagine va bene.
+- **Rifiuta** (✗): l'immagine non va bene.
 
-Se non è soddisfatto di un risultato, utilizzi l'icona **Rigenera** (freccia circolare):
+![I pulsanti Crea di nuovo, Approva e Rifiuta sotto un'immagine](/img/kb/content-creation-flows/user-guide-automated-image-flow/23-test-image-buttons.png)
 
--   **Modifica**: può modificare il testo del prompt o aggiungere nuovi attributi tramite trascinamento specificamente per quello SKU.
+Per creare di nuovo un'immagine:
 
--   **Nessun limite**: può rigenerare un'immagine tutte le volte necessarie fino a ottenere il risultato desiderato.
+1. Clicchi sulla freccia circolare sotto l'immagine.
+2. Descriva che cosa deve cambiare, per esempio *meno ombra, il logo più grande, una luce più calda*. Per usare il Flow così com'è ora, lasci vuoto il campo.
+3. Clicchi su **Crea di nuovo**.
 
--   **⚠️ Importante**: una nuova generazione **elimina definitivamente** la versione precedente dell'immagine.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/CEgHxH_y3eClyY2jxcXg1pAUpocdbFQwbQ.png)
+Fozzels aggiunge la Sua nota solo al prompt di questa immagine.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/ipoM6y0fgh9G7Rpm1mmCt7mWXvyDn2JikQ.png)
+![La finestra Crei di nuovo questa immagine](/img/kb/content-creation-flows/user-guide-automated-image-flow/22-create-this-image-again.png)
 
-### 5\. Sincronizzazione con il negozio
+Per testare di nuovo tutto il prodotto, clicchi su **Di nuovo**. Per nascondere le sue immagini, clicchi su **Comprimi**.
 
-Poiché l'automazione completa è attualmente disattivata per garantire la qualità, è Lei a decidere quando pubblicare i contenuti:
+:::tip
+Una nota è un modo rapido per migliorare una sola immagine. Se la stessa nota è utile per più immagini, la aggiunga al prompt nel passaggio 4. Così la riceve ogni prodotto.
+:::
 
--   **Singolarmente**: faccia clic sul pulsante con il segno di spunta direttamente sull'immagine nella colonna `Results`.
+### Guardi un'immagine in dettaglio
 
--   **Stato**: fino alla pubblicazione, la colonna `Synchronized At` mostrerà lo stato `Wait for result confirmation`.
+Clicchi su un'immagine per aprirla in una vista grande. In alto vede l'angolazione e il prodotto, per esempio *Frontale · 5-pocket wide leg jeans | Cellma · 1 di 4*.
 
--   **⚠️ Avviso**: la sincronizzazione è **irreversibile -** non può essere annullata una volta avviata.
+- **Solo l'immagine / Accanto alla foto di origine**: veda la nuova immagine da sola o accanto alla foto di origine. Dopo che ha creato di nuovo un'immagine, può confrontarla anche con la versione precedente.
+- **Frecce e miniature**: vada alle altre immagini di questo prodotto.
+- **Approva / Rifiuta**: decida qui sull'immagine.
+- **Cosa deve cambiare? (facoltativo)** e **Crea di nuovo**: dica all'IA che cosa cambiare e crei di nuovo l'immagine.
+- **Prompt di [angolazione]**: il prompt esatto che l'IA ha ricevuto per questa immagine, con i dati del prodotto inseriti. Per cambiare il prompt per tutti i prodotti, vada al passaggio 4.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/c9uHBa_kSFHkR_YXg2rBCu-uOXq4xMWgVw.png)
+![La vista grande di un'immagine con i pulsanti e il prompt](/img/kb/content-creation-flows/user-guide-automated-image-flow/24-image-viewer.jpg)
 
-### Buona fortuna e buona creazione!
+:::tip
+Un'immagine è diversa da come se l'aspettava? Legga prima il suo prompt. Vede esattamente quali istruzioni ha ricevuto l'IA.
+:::
 
-Congratulazioni! Ora dispone di tutti gli strumenti per padroneggiare il **flusso di immagini di Fozzels**. Questo è il Suo spazio per trasformare le idee in contenuti visivi di alta qualità in pochi clic.
+### Dopo il test
 
-## Guardi le istruzioni dettagliate nel video
+In fondo vede un riepilogo, per esempio *1 di 1 prodotti testati*.
+
+- **È soddisfatto delle immagini?** Approvi le immagini che vuole nel Suo negozio, oppure continui con l'avvio. Le immagini che non ha approvato attendono nella revisione del Flow.
+- **Non è soddisfatto delle immagini?** Torni al **passaggio 4**, cambi il prompt e testi di nuovo.
+
+Clicchi su **Avanti: avvio** per continuare. Per avviare senza un test, clicchi su **Salta il test**. Consigliamo di testare prima alcuni prodotti, soprattutto se crea molte immagini per prodotto.
+
+## Passaggio 6. Avvio
+
+L'ultimo passaggio mostra che cosa farà il Suo Flow. Controlli tutto, decida come funziona il Flow e lo avvii. Può cambiare tutte le impostazioni in seguito.
+
+### Riepilogo
+
+Il **Riepilogo** mostra le Sue scelte dei passaggi precedenti:
+
+- Il nome del Flow e il negozio
+- Il tipo di immagine e il numero di immagini per prodotto
+- Le foto di origine e i prodotti
+- I blocchi e il modello di IA
+- Il numero di immagini che ha testato
+
+Per cambiare qualcosa, clicchi su **modifica** accanto alla riga. Va subito a quel passaggio. Per vedere di nuovo le Sue immagini di test, clicchi su **Visualizza** accanto a *Test*.
+
+![Passaggio 6: il Riepilogo e il blocco Cosa succederà](/img/kb/content-creation-flows/user-guide-automated-image-flow/25-summary-and-what-will-happen.jpg)
+
+### Cosa succederà
+
+A destra, Fozzels spiega che cosa succede dopo l'avvio, per esempio:
+
+1. Dalla prossima esecuzione Fozzels elabora 1 prodotto al giorno, fino al completamento di tutti i prodotti.
+2. Ogni immagine attende la Sua approvazione nella pagina del flusso, con la foto di partenza accanto a quella nuova.
+3. Le immagini approvate vanno nella galleria, dopo le Sue foto.
+
+Sotto vede una **stima** del costo: il numero di immagini e il prezzo previsto. Se ha testato il Flow, il prezzo per immagine viene dal costo delle Sue immagini di test. Fozzels mostra separatamente i costi aggiuntivi, come lo spazio esatto intorno al prodotto.
+
+### Come funziona il flusso
+
+#### Quanti prodotti al giorno?
+
+Scelga **10**, **25** o **50 al giorno**, oppure scriva un numero Suo. Fozzels mostra quanti giorni servono per tutti i prodotti del Flow. Aggiunge automaticamente i nuovi prodotti che soddisfano le Sue condizioni.
+
+:::tip
+Scelga un numero che riesce a controllare. Ogni prodotto riceve tutte le immagini del Flow. Con 4 immagini per prodotto e 25 prodotti al giorno, ha 100 nuove immagini da controllare ogni giorno.
+:::
+
+#### Chi approva le immagini?
+
+Ogni immagine attende il Suo OK nella pagina del Flow prima di andare al Suo negozio.
+
+### Impostazioni avanzate
+
+Apra **Impostazioni avanzate (nome file, dimensioni, ruoli, visibilità, destinazioni)** per avere più controllo. Fozzels le ha già configurate, quindi Le servono solo per esigenze particolari.
+
+#### Nome file per le immagini inviate e scaricate
+
+Imposti il nome del file senza l'estensione. Il valore predefinito è `{name}_{generation_id}`:
+
+- `{name}`: il nome del prodotto.
+- `{generation_id}`: l'ID Fozzels dell'immagine.
+- Il codice di un attributo, per esempio `{color}`. Selezioni un attributo in **Aggiungi un attributo al nome file** per inserirlo.
+
+Può usare lettere, numeri, spazi, `_` e `-`. Fozzels cambia il nome in minuscolo e cambia gli spazi in `-`.
+
+:::note
+Il nome di un'immagine che va al Suo negozio finisce sempre con `_{generation_id}`, perché così Fozzels riconosce le proprie immagini. Nei download ZIP, Fozzels usa il nome così com'è. I file con lo stesso nome ricevono `_01`, `_02` e così via.
+:::
+
+#### Destinazioni
+
+Le destinazioni sono i posti in cui vanno le immagini approvate: il Suo negozio, altri Suoi negozi, server FTP, o più di questi insieme. Il Suo negozio del passaggio 1 è attivo per impostazione predefinita. Per aggiungere un'altra destinazione, clicchi su **Aggiungi destinazione**.
+
+![Le Impostazioni avanzate con il nome del file, le destinazioni e la posizione dell'immagine](/img/kb/content-creation-flows/user-guide-automated-image-flow/26-advanced-settings.png)
+
+:::note
+Non tutte le piattaforme supportano tutte le opzioni qui sotto. Fozzels mostra solo le opzioni che la Sua piattaforma supporta.
+:::
+
+#### Posizione dell'immagine nel negozio
+
+È la posizione delle immagini nella galleria del prodotto. Un numero più basso viene prima: **1** è la prima immagine (in evidenza). Il valore predefinito, **101**, mette le immagini dopo quelle che gestisce il Suo negozio.
+
+Questa opzione funziona per **Magento 2, Shopify, WooCommerce, VTEX, KatanaPIM e NextChapter**.
+
+- In **Shopify** sceglie un posto: primo, da 2 a 10, oppure ultimo. Shopify ha una sola galleria per prodotto, quindi non può impostare la posizione per variante.
+- Sulle altre piattaforme, è la piattaforma a decidere dove mettere le nuove immagini.
+
+#### Ruoli dell'immagine nel negozio
+
+Scelga quali ruoli ricevono le immagini nel Suo negozio, per esempio **Base**, **Thumbnail**, **Small** o **Swatch**. Questa opzione funziona solo per **Magento 2**.
+
+#### Altre opzioni
+
+- **Nascondi le immagini inviate nella pagina del prodotto**: Fozzels aggiunge le immagini al prodotto, ma i Suoi clienti non le vedono. *Solo Magento 2.*
+- **Salva anche le immagini come predefinite per tutte le viste del negozio**: Fozzels salva le immagini per tutto il prodotto, non solo per la vista negozio di questo Flow. *Solo Magento 2.*
+- **Sostituisci l'immagine di origine invece di aggiungerne una nuova**: la nuova immagine prende il posto della foto di origine. Fozzels poi **elimina la foto di origine dal Suo negozio**. *Magento 2 e NextChapter.* Veda i dettagli più sotto.
+- **Elabora di nuovo il prodotto quando cambia l'immagine di origine**: quando cambia la foto originale nel Suo negozio, Fozzels crea nuove immagini per quel prodotto. *Magento 2 e NextChapter.*
+
+![La posizione dell'immagine, i ruoli dell'immagine e le altre opzioni](/img/kb/content-creation-flows/user-guide-automated-image-flow/27-position-roles-and-options.png)
+
+#### Sostituisca l'immagine di origine
+
+Con **Sostituisci l'immagine di origine invece di aggiungerne una nuova**, la nuova immagine prende il posto della foto di origine:
+
+- In **Magento 2** riceve posizione, etichetta, ruoli e visibilità della foto di origine.
+- In **NextChapter** riceve la stessa posizione e i testi ALT di tutte le lingue.
+
+Può usare questa opzione solo quando è chiaro quale foto sostituisce la nuova immagine. Il Flow deve usare come origine **solo la foto principale** e creare **un'immagine per prodotto**. In tutti gli altri casi, Fozzels aggiunge le nuove immagini.
+
+:::warning
+Faccia una copia delle Sue foto originali prima di usare questa opzione. Fozzels elimina dal Suo negozio la foto di origine sostituita.
+:::
+
+#### Etichetta IA nel file
+
+Ogni immagine generata riceve nei metadati un'etichetta "generato dall'IA", come richiede l'AI Act dell'UE.
+
+- **Automatico (consigliato)**: Fozzels seleziona *Foto reale modificata con l'IA* quando ha creato l'immagine da una foto (prodotto, modello o scena). Negli altri casi seleziona *Creato dall'IA*.
+- **Creato dall'IA** o **Foto reale modificata con l'IA**: Fozzels usa sempre questa etichetta.
+
+![L'elenco Etichetta IA nel file con le sue opzioni](/img/kb/content-creation-flows/user-guide-automated-image-flow/28-ai-label-in-the-file.png)
+
+#### Dimensione e formato immagine
+
+Attivi questa opzione per dare a ogni immagine generata una larghezza e un'altezza esatte. Può anche cambiare il formato e la qualità. Fozzels addebita questa operazione per immagine e mostra il prezzo accanto al titolo. Conserva l'immagine originale.
+
+1. Selezioni un'**Impostazione salvata**, oppure clicchi su **Nuova impostazione**.
+2. Inserisca un nome per l'impostazione.
+3. Inserisca la **Larghezza** e l'**Altezza** in pixel. Per cambiare solo il formato, selezioni **Mantenere la dimensione originale**.
+4. Per riempire tutta la dimensione e tagliare i bordi che sporgono, selezioni **Ritaglia per riempire**. Senza questa opzione, l'immagine intera entra nella dimensione.
+5. Selezioni il **Formato** (per esempio JPEG) e la **Qualità** in %.
+6. Clicchi su **Salva impostazione**.
+
+L'**Anteprima del ridimensionamento** mostra il risultato: dimensione, scala, ritaglio e formato. Per cambiare un'impostazione salvata, clicchi su **Modifica**. Fozzels mostra se altri Flow usano l'impostazione.
+
+:::note
+Il formato JPEG non ha trasparenza, quindi le aree trasparenti diventano bianche.
+:::
+
+![Il blocco Dimensione e formato immagine con un'impostazione salvata](/img/kb/content-creation-flows/user-guide-automated-image-flow/29-image-size-and-format.png)
+
+![La finestra Nuova impostazione con dimensione, formato e qualità](/img/kb/content-creation-flows/user-guide-automated-image-flow/30-new-size-setting.png)
+
+### Avvii il Suo Flow
+
+Quando tutto è corretto, clicchi su **Avvia flusso**. Fozzels inizia con la prossima esecuzione. Trova le immagini nella pagina del Flow quando sono pronte da controllare.
+
+Se non è pronto, clicchi su **Salva come bozza**. Per continuare in seguito, apra la pagina del Flow e clicchi su **Continua configurazione**.
+
+## La pagina del Flow
+
+Dopo l'avvio arriva alla pagina del Flow. Qui segue l'avanzamento, controlla le nuove immagini e cambia le impostazioni.
+
+### In alto
+
+- Il **nome del Flow** e il suo stato, per esempio **Attivo**. Per cambiare il nome, clicchi sulla matita.
+- Un breve riepilogo: negozio, tipo di immagine, numero di immagini per prodotto e modello di IA.
+- **Esegui ora**: avvii subito il Flow. Non deve attendere la prossima esecuzione.
+- **Test**: testi di nuovo il Flow su prodotti, come nel passaggio 5.
+
+Sotto vede tre schede:
+
+- **Da fare ora**: quante immagini attendono la Sua approvazione, per esempio *4 immagini attendono la Sua approvazione*. Vanno al Suo negozio solo dopo il Suo OK. Clicchi su **Rivedi immagini** per iniziare.
+- **Prossima esecuzione**: quando il Flow viene eseguito la prossima volta (per esempio *Domani*) e quanti prodotti elabora al giorno.
+- **Create finora**: il numero di immagini e prodotti completati.
+
+La barra **Avanzamento** mostra quante immagini sono approvate, in attesa di approvazione, rifiutate o non create, e ancora da creare.
+
+![La pagina del Flow con le tre schede, la barra Avanzamento e la scheda Impostazioni](/img/kb/content-creation-flows/user-guide-automated-image-flow/31-flow-page.jpg)
+
+### Scheda Immagini: controlli le Sue immagini
+
+Qui decide quali immagini vanno al Suo negozio. Usi i filtri **In attesa di Lei**, **Approvate** e **Tutte**.
+
+Ogni scheda mostra il prodotto, il suo SKU e l'angolazione (per esempio *000001 · Dettaglio ravvicinato*). Mostra anche lo stato (per esempio **Da verificare**), la foto di origine e la nuova immagine. Sotto ogni immagine trova:
+
+- **Approva**: l'immagine va al Suo negozio, nel posto che ha impostato nel Flow.
+- **Crea di nuovo**: crea di nuovo l'immagine. Può aggiungere una nota su che cosa deve cambiare.
+- **Rifiuta**: l'immagine non va al Suo negozio.
+- **Visualizza ingrandita**: apre l'immagine in una vista grande, accanto alla foto di origine e con il suo prompt.
+
+![La scheda Immagini con le immagini che attendono il controllo](/img/kb/content-creation-flows/user-guide-automated-image-flow/32-images-tab.jpg)
+
+:::note
+Le immagini approvate vanno automaticamente al Suo negozio. Per togliere un'immagine che è già nel Suo negozio, la rimuova nel negozio stesso. Se la rifiuta in Fozzels, resta nel Suo negozio.
+:::
+
+### Scheda Impostazioni: controlli e cambi il Flow
+
+La scheda **Impostazioni** mostra tutto ciò che fa il Flow, nello stesso ordine della procedura guidata. Per modificare una sezione, clicchi su **Cambia** accanto alla sezione.
+
+- **Altre immagini dalla stessa esecuzione** mostra le immagini per prodotto e il loro posto nella galleria. Se ha impostato una posizione nel passaggio 6, le immagini occupano i posti successivi uno dopo l'altro. Per esempio, con la posizione 7, quattro immagini vanno ai posti 7, 8, 9 e 10.
+- **Ciò che legge l'IA** mostra il prompt completo che Fozzels invia per ogni prodotto: tutti i blocchi e il Suo testo. In **Poi, per ogni immagine** vede l'istruzione aggiuntiva per ogni angolazione.
+
+A destra vede:
+
+- **Stato**: attivi o disattivi il Flow. Quando è disattivato, non crea nulla.
+- **Avanzamento** e la **stima** del costo.
+- **Modello AI**: il modello, il suo utilizzo e la dimensione dell'immagine. Per usare un altro modello, clicchi su **Cambia**.
+- Come funziona il Flow: i prodotti al giorno, il nome del file e se il Flow viene eseguito di nuovo quando cambia la foto di origine.
+- **Dove vanno le immagini**: il posto nel Suo negozio, i ruoli dell'immagine, la dimensione e il formato, e l'etichetta IA.
+
+![La scheda Impostazioni con le sezioni del Flow](/img/kb/content-creation-flows/user-guide-automated-image-flow/33-settings-tab.jpg)
+
+![La sezione Ciò che legge l'IA con il prompt completo](/img/kb/content-creation-flows/user-guide-automated-image-flow/34-what-the-ai-reads.jpg)
+
+### Scheda Cronologia
+
+La scheda **Cronologia** mostra ogni esecuzione del Flow. Per ogni esecuzione vede quante immagini ha creato Fozzels, quante ne ha approvate e rifiutate Lei, e se l'esecuzione è completata.
+
+## Media creati (elenco dei lotti)
+
+Clicchi su **Media creati** nella pagina del Flow per aprire l'elenco dei lotti. Mostra in un solo posto tutte le immagini del Flow, con il loro stato.
+
+### Stato delle Sue immagini
+
+Quattro schede in alto mostrano quante immagini hanno ciascuno stato:
+
+- **Da verificare**: deve controllarle.
+- **Approvate**: pronte, ma non ancora nel Suo negozio.
+- **Nel negozio**: pubblicate nel Suo negozio.
+- **Non riuscite**: richiedono la Sua attenzione.
+
+In **Elenco completamenti Immagine** può filtrare le immagini per stato: **Tutte**, **Da verificare**, **Approvate**, **Nel negozio**, **Non riuscite** o **In creazione**. Ogni immagine ha un punto colorato per il suo stato. La legenda sotto l'elenco spiega i colori.
+
+Può vedere l'elenco in tre modi: **Verifica**, **Prodotti** e **Galleria**.
+
+### Vista Prodotti
+
+Questa vista ha una riga per prodotto e una colonna per ogni immagine del Flow, per esempio *Frontale*, *Posteriore*, *Laterale* e *Dettaglio ravvicinato*. Vede anche:
+
+- Il nome del prodotto e lo SKU. Per aprire il prodotto nel Suo negozio, clicchi sulla freccia accanto allo SKU.
+- Il fornitore di IA.
+- **Revisione**: quante immagini del prodotto sono approvate e quante attendono ancora, per esempio *0/4 approvate · 4 da rivedere*.
+- **Eseguito il**: quando Fozzels ha creato le immagini.
+- **Sincronizzato il**: quante immagini sono nel Suo negozio, per esempio *0 di 4*.
+- Il pulsante **Rivedi**: controlli le immagini di quel prodotto.
+
+Usi i filtri sopra le colonne per cercare per nome, SKU o data. Usi **Azioni** per fare qualcosa con più prodotti selezionati insieme. Usi **Visibilità colonne** per nascondere colonne.
+
+![Media creati: la vista Prodotti](/img/kb/content-creation-flows/user-guide-automated-image-flow/35-created-media-products-view.jpg)
+
+### Vista Galleria
+
+Questa vista mostra tutte le immagini come schede, con il prodotto, l'angolazione e lo stato.
+
+![Media creati: la vista Galleria](/img/kb/content-creation-flows/user-guide-automated-image-flow/36-created-media-gallery-view.jpg)
+
+L'icona della nuvola mostra dove Fozzels ha inviato un'immagine. Il numero sull'icona mostra quante destinazioni hanno l'immagine, per esempio *1* o *0/1*. Passi il mouse sull'icona per vedere la destinazione e lo stato della consegna:
+
+- *Consegnata*, con la data e l'ora.
+- *In attesa*, quando l'immagine parte con la prossima esecuzione pianificata.
+
+![Un'immagine che Fozzels ha consegnato al negozio](/img/kb/content-creation-flows/user-guide-automated-image-flow/37-delivered-to-the-shop.png)
+
+![Un'immagine che attende la prossima esecuzione pianificata](/img/kb/content-creation-flows/user-guide-automated-image-flow/38-waiting-for-the-next-run.png)
+
+### Vista Verifica
+
+È il modo più rapido per controllare. Vede un prodotto alla volta, immagine per immagine.
+
+- A sinistra, la **Coda di verifica** mostra i prodotti con il loro avanzamento, per esempio *0/4*.
+- Al centro vede la nuova immagine con il suo stato, la sua angolazione e il suo sfondo, per esempio *Frontale · Sfondo originale*.
+- A destra, **Originale** mostra le foto di origine che ha usato l'IA.
+- Per scorrere le immagini del prodotto, usi le frecce (**Immagine 1 di 4**) o le miniature in basso.
+
+![La vista Verifica con la nuova immagine, le foto originali e i pulsanti](/img/kb/content-creation-flows/user-guide-automated-image-flow/39-review-view.jpg)
+
+Per ogni immagine vede:
+
+- **Versioni**: le fasi che l'immagine ha attraversato, per esempio *Originale → Spazio uniforme intorno al prodotto → Contrassegnata come generata dall'IA*.
+- **Destinazioni**: dove va l'immagine e il suo stato, per esempio *in attesa*.
+- **Posizione**, **Ruoli** e **Nascondi su PDP**: cambi il posto nella galleria, i ruoli e la visibilità solo per questa immagine. **Ruoli** e **Nascondi su PDP** sono disponibili per Magento 2.
+
+Poi decida:
+
+- **Approva**: l'immagine va al Suo negozio. Per approvare tutte le altre immagini del prodotto ancora in attesa, clicchi su **Approva le rimanenti**.
+- **Rifiuta**: l'immagine non va al Suo negozio. Può anche rifiutare un'immagine approvata, se non è ancora nel Suo negozio.
+- **Rigenera**: crei di nuovo un'immagine rifiutata. Veda la sezione successiva.
+
+![Immagini approvate nella vista Verifica](/img/kb/content-creation-flows/user-guide-automated-image-flow/40-approved-images.png)
+
+![Un'immagine rifiutata con il pulsante Rigenera](/img/kb/content-creation-flows/user-guide-automated-image-flow/41-rejected-image-regenerate.png)
+
+Quando ha controllato tutto, vede *Non resta nulla da verificare in questo batch*. Per vedere di nuovo l'elenco completo, clicchi su **Mostra tutti i prodotti**.
+
+![Il messaggio Non resta nulla da verificare in questo batch](/img/kb/content-creation-flows/user-guide-automated-image-flow/42-nothing-left-to-review.jpg)
+
+:::note
+Fozzels invia le immagini approvate al Suo negozio con la prossima esecuzione pianificata, entro circa 10 minuti. Fino a quel momento lo stato è *Approvata* e l'icona della nuvola mostra *0/1*. Dopo la consegna, lo stato diventa *Nel negozio*.
+:::
+
+### Rigeneri un'immagine con altre impostazioni
+
+Nell'elenco dei lotti, **Rigenera** fa più di *Crea di nuovo* nel test. Può cambiare tutte le impostazioni per questa singola immagine. Si apre una finestra con questi passaggi:
+
+1. **Quale modello AI?**
+2. **Quale sfondo?**
+3. **Scena e modello**
+4. **Quali foto del prodotto usa l'IA?**
+5. **Il Suo prompt**
+
+La finestra parte dalle impostazioni che Fozzels ha usato per ultime per l'immagine. Cambi ciò che Le serve, per esempio il modello di IA, le foto di origine, i preset o il prompt. Poi clicchi su **Crea di nuovo**.
+
+:::note
+Le Sue modifiche valgono solo per questa immagine. Il Flow mantiene le proprie impostazioni. Se vuole la modifica per ogni prodotto, la faccia anche nelle impostazioni del Flow.
+:::
+
+![Rigenera: il passaggio del modello di IA](/img/kb/content-creation-flows/user-guide-automated-image-flow/43-regenerate-ai-model.jpg)
+
+![Rigenera: le foto del prodotto e il prompt](/img/kb/content-creation-flows/user-guide-automated-image-flow/44-regenerate-photos-and-prompt.jpg)

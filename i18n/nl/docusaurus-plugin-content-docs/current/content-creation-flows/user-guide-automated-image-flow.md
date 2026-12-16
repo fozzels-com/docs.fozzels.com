@@ -3,360 +3,763 @@ id: '103000400446'
 title: '4.5.1. Gebruikershandleiding: Geautomatiseerde afbeeldingsstroom'
 sidebar_position: 14
 slug: /content-creation-flows/user-guide-automated-image-flow
-description: Afbeeldingsstroom is een professioneel gereedschap dat is ontworpen voor de massale generatie en synchronisatie van productafbeeldingen met behulp van AI. Door een stroom eenmaal in te stellen, stelt u een autonoom systeem
+description: >-
+  Maak met AI productafbeeldingen voor veel producten tegelijk. Stel een Image
+  Flow in zes stappen in, test hem op echte producten, start hem en controleer
+  elke afbeelding voordat die naar uw winkel gaat.
 keywords:
 - afbeeldingsflow
 - beeldflow
 ---
 
-**Afbeeldingsstroom** is een professioneel gereedschap dat is ontworpen voor de massale generatie en synchronisatie van productafbeeldingen met behulp van AI. Door een stroom eenmaal in te stellen, stelt u een autonoom systeem in dat duizenden producten verwerkt, inclusief nieuwe items die in de toekomst aan uw winkel worden toegevoegd via dynamische op voorwaarde gebaseerde filtering.
+**Image Flow** maakt met AI productafbeeldingen voor veel producten tegelijk. U stelt een Flow één keer in en test hem op een paar echte producten. Daarna verwerkt Fozzels uw hele selectie. Nieuwe producten die later aan uw voorwaarden voldoen, doen ook mee.
 
-> **Belangrijk:** We raden u ten zeerste aan de stroom **niet te activeren** (de schakelaar "Actieve stroom" **UIT** houden) totdat u alle configuraties hebt voltooid en uw instellingen hebt getest.
+U stelt een nieuwe Image Flow in met een wizard van zes stappen:
 
-## 1. Een nieuwe afbeeldingsstroom aanmaken (tabblad 1)
+1. **Winkel**: koppeling, website en store view
+2. **Welk soort beeld?**: soort afbeelding, AI-model en achtergrond
+3. **Producten**: selectie, presets en productfoto's
+4. **Beeld verrijken**: stijl, meer afbeeldingen, regels en prompt
+5. **Testen**: probeer de Flow uit op echte producten
+6. **Starten**: controleren en starten
 
-Dit tabblad verwerkt de basisidentiteit en -verbinding van uw automatisering. Er zijn twee primaire manieren om een ​​nieuwe stroom in te stellen:
+Het paneel links toont alle stappen. Zo weet u altijd waar u bent en wat er nog komt.
 
--   **Optie A: Via het menu Afbeeldingsstromen** - Navigeer naar het gedeelte **Afbeeldingsstromen** in de bovennavigatiebalk en klik op de knop **Nieuwe afbeeldingsstroom**. Selecteer achtereenvolgens uw integratie, website en winkel uit de vervolgkeuzelijsten.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/aGysMRzpl5ijAiHFUH5TFnasSdIEP1py9w.png)
+:::note
+Niets gaat naar uw winkel zonder uw goedkeuring. Elke afbeelding wacht eerst op uw akkoord.
+:::
 
--   **Optie B: Uit de productcatalogus** - In het gedeelte **Catalogus → Producten** filtert u de producten die u wilt verwerken, selecteert u deze en klikt u op **Acties → afbeeldingsstroom maken**. Deze methode is sneller omdat deze automatisch uw winkel- en productgeselecteerde context vooraf invult.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/WVP7KcJNwsPTLqIzLSQQwGsAoBCdxAdqLg.png)
+## Stap 1. Winkel
 
-**Essentiële stappen:**
+Ga naar **Afbeelding Flows** en klik op **Create a new flow**. De wizard opent.
 
-1.  **Noem uw stroom:** Geef uw stroom een duidelijke, beschrijvende naam (bijv. "Zomerjurken 2026 - Gemini Pro").
+In de eerste stap kiest u voor welke winkel de afbeeldingen zijn. Alles wat u hierna instelt, geldt voor deze combinatie.
 
-2.  **Sla uw voortgang op:** Alle wijzigingen die u hebt aangebracht in de stroomnaam of winkelgeselecteerde, moeten worden bevestigd door op de knop **Indienen** onder aan de pagina te klikken.
+1. Selecteer de **Koppeling**: uw winkel of PIM.
+2. Selecteer de **Website**. Dit veld is beschikbaar nadat u een koppeling hebt geselecteerd.
+3. Selecteer de **Store view (taal)**. Dit veld is beschikbaar nadat u een website hebt geselecteerd.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/XUm-rzBUqRa_mFIUflBlrrZlaYzDnRHgMw.png)
+![Stap 1, Winkel: de velden Koppeling, Website en Store view](/img/kb/content-creation-flows/user-guide-automated-image-flow/01-store.jpg)
 
-## 2. AI-configuratie (tabblad 2)
+Daarna toont een bevestigingsbalk uw keuze en het aantal producten in die store view. Bijvoorbeeld: *Fozzels test website › Netherlands › fr · 16 producten*.
 
-Op dit tabblad definieert u de "intelligentie" en visuele uitvoer van uw generatie. De instellingen verschillen aanzienlijk afhankelijk van de provider die u hebt gekozen.
+![Stap 1, Winkel: de bevestigingsbalk met de gekozen store view en het aantal producten](/img/kb/content-creation-flows/user-guide-automated-image-flow/02-store-selected.jpg)
 
-### OpenAI | ChatGPT
+Klik op **Volgende: welk soort beeld?** om verder te gaan. De knop is pas actief als u de koppeling, de website en de store view hebt geselecteerd.
 
-Bij het selecteren van het model **GPT Image 1** hebt u toegang tot de volgende parameters:
+:::note
+Staat uw winkel niet in de lijst? Koppel hem eerst onder **Integraties** en open daarna de wizard opnieuw.
+:::
 
--   **Kwaliteit**: Selecteer uw voorkeursgenering kwaliteit uit het vervolgkeuzelijstmenu (**Auto, Hoog, Gemiddeld of Laag**).
+## Stap 2. Welk soort beeld?
 
--   **Afbeeldingsgrootte**: Kies het gewenste formaat uit het vervolgkeuzelijstmenu (**Auto, Vierkant, Liggend of Portret**). Opmerking: een interactief raster voor GPT komt binnenkort beschikbaar.
+In deze stap bepaalt u wat Fozzels maakt: het soort afbeelding, het AI-model, het formaat en de achtergrond. Bovenaan ziet u de store view uit stap 1 en het aantal producten daarin.
 
--   **Afbeeldingstelwerk**: U kunt per enkel uitvoering **tussen 1 en 4 variaties** voor elk product genereren, zodat u meerdere opties voor handmatige beoordeling hebt.
+:::tip
+Gebruik een merkprofiel om tijd te besparen. Klik op **Merkprofiel laden** om het model, het formaat, de achtergrond, de presets, de stijl en de regels uit een opgeslagen profiel in te vullen. Klik op **Opslaan als merkprofiel** om de huidige instellingen te bewaren voor uw volgende Flows.
+:::
 
--   **Technische limieten**: De maximale invoerbestandsgrootte voor GPT is **50 MB**.
+### Kies het soort afbeelding
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/6Id3aPkXYEb0MEhxve0-510480uvgB2VrA.png)
+Elke kaart toont een voorbeeld van voor en na. Uw keuze bepaalt welke bouwblokken u in stap 4 ziet en welk formaat Fozzels voorstelt.
 
-### ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/5NYWCV_4Lb3wxJ4MwkVOe96Mk4o5LU4NVg.png)![](/img/kb/content-creation-flows/user-guide-automated-image-flow/oiDXnZOLp3NVu3waNL4ZREtyriHjNEvGgQ.png)![](/img/kb/content-creation-flows/user-guide-automated-image-flow/eQxo8gJitU9Q5Zp7y3BE4FljSNrHhgqITw.png)Google | Gemini
+- **Achtergrond wijzigen**: het product blijft hetzelfde. Alleen de achtergrond verandert.
+- **Packshot**: een nette productafbeelding, recht van voren, op een effen achtergrond.
+- **Lifestyle of sfeer**: het product in een omgeving die bij uw merk past.
+- **Packshot naar AI-model**: van een flatlay, ghost mannequin of packshot naar een model dat het product draagt.
+- **Detail of close-up**: ingezoomd op de stof, de sluiting, het logo of de afwerking.
+- **Kleurvariant**: dezelfde afbeelding in een andere kleur uit uw productattributen.
+- **Social media of banner**: een staande of brede afbeelding met ruimte voor tekst.
+- **Overig**: beschrijf zelf wat u wilt, of gebruik in stap 4 een voorbeeldfoto.
 
-Gemini-modellen gebruiken een interactief **uitvoerraster** voor precieze controle over uw resultaten.
+![Stap 2: de kaarten met de soorten afbeeldingen](/img/kb/content-creation-flows/user-guide-automated-image-flow/03-kinds-of-image.jpg)
 
--   **Beschikbare modellen**: Kies tussen **Gemini 2.5 Flash (Nano Banana)**, **Gemini 3 Pro (Nano Banana Pro)** en **Gemini 3.1 Flash (Nano Banana 2)**.
+### Kies het AI-model
 
--   **Afbeeldingstelwerk**: Voor alle Gemini-modellen is deze waarde vast ingesteld op **1** (het veld is uitgeschakeld) omdat ze één geoptimaliseerde afbeelding per aanvraag genereren.
+Het model bepaalt het detail, de juistheid van de kleuren en de prijs per afbeelding. Fozzels heeft de aanbevolen optie al geselecteerd. U kunt het model later wijzigen. U hoeft uw Flow dan niet opnieuw in te stellen.
 
--   **Technische limieten**: De maximale invoerbestandsgrootte is **7–10 MB**.
+- **Snel en voordelig**: goed voor achtergronden en packshots in grote aantallen.
+- **Standaard** (aanbevolen): betrouwbaar voor lifestyle- en sfeerbeelden. Logo's en labels blijven intact.
+- **Hoogste kwaliteit**: voor hero-beelden, virtueel passen en close-ups waarbij elk detail telt. Tot 4K.
+- **Eigen keuze**: selecteer zelf een aanbieder (OpenAI, xAI, Alibaba Cloud of Google Gemini) en een van zijn modellen.
 
--   **Virtueel passen**: Een gespecialiseerd model voor mode.
-**Opmerking:** Voor dit model is het uitvoerraster uitgeschakeld omdat het systeem automatisch een vast, geoptimaliseerd formaat gebruikt om realistische kleding montage te garanderen.
+Elke kaart toont het model, de kwaliteit en snelheid, de prijs en hoeveel referentiebeelden het model accepteert.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/Ydm8oxLyvSgZ7H_x5R1Uf0kb_u7RxmIXRw.png)
+![Stap 2: de kaarten met AI-modellen en de lijst met aanbieders](/img/kb/content-creation-flows/user-guide-automated-image-flow/04-ai-model.jpg)
 
-#### **Het uitvoerraster gebruiken (alleen Gemini)**
+### Kies het formaat
 
-Met het raster kunt u de exacte "vorm" en kwaliteit van uw gegenereerde afbeeldingen bepalen:
+Selecteer onder **Waar gebruik je de afbeelding?** de optie **Productpagina**, **Productpagina, portret**, **Social**, **Banner** of **Overig**. Fozzels stelt dan een passende beeldverhouding en resolutie in.
 
-1.  **Selecteer aspectverhouding:** Kies in de linkerkolom een verhouding (bijv. **1:1 vierkant** voor productkaarten, **3:4 portret** voor mode of **16:9 liggend** voor banners).
+U kunt ze ook zelf selecteren:
 
-2.  **Selecteer resolutie (kwaliteit):** Kies een kolom op basis van de mogelijkheden van het model (**1K, 2K of 4K**). Klik op de specifieke resolutiecel (bijv. **1024x1024**).
+- **Beeldverhouding**: vierkante, liggende of staande formaten, zoals 1:1, 4:3, 16:9 of 3:4.
+- **Resolutie**: bijvoorbeeld 1K of 2K.
 
-3.  **Visuele bevestiging:** Een groen vinkje verschijnt in de geselecteerde cel. Controleer het **voorbeeldpaneel** aan de rechterkant om de framevorm, exacte pixelafmetingen en de **geschatte tokens** (geschatte kosten) voor de generatie te zien.
+Welke formaten en resoluties beschikbaar zijn, hangt af van het AI-model. Het **Voorbeeld** rechts toont de vorm, de resolutie in pixels en de geschatte bestandsgrootte.
 
-4.  **Compatibiliteit:** Cellen die zijn gemarkeerd als "Niet ondersteund" zijn niet beschikbaar voor het geselecteerde model.
+### Kies de achtergrond
 
-**⚠️ Herinnering:** Zorg ervoor dat u na het selecteren van uw model- en uitvoerinstellingen op de knop **Opslaan** klikt om deze voorkeuren op te slaan. Uw stroom zal deze wijzigingen niet toepassen tenzij ze zijn opgeslagen.
+Zet **Welke achtergrond?** aan om elke afbeelding dezelfde achtergrondkleur te geven.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/gkfM9PdTV36LEV-UL7SN9obfvD3AOKt7_Q.png)
+- Selecteer een standaardkleur, zoals Puur wit, Lichtgrijs of Crème, of selecteer een transparante achtergrond.
+- Klik op de kleurkiezer om uw eigen kleur te gebruiken.
+- Vink **Zachte schaduw onder het product behouden** aan om een zachte schaduw onder het product toe te voegen.
 
-## 3. Stroomselectie en prompt (tabblad 3)
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/H3B5OOvEGyTufKlUAsFd_uzfwAVXLbVcEA.png)
+Staat de achtergrond uit? Dan bepalen het soort afbeelding en de scène die u later kiest de achtergrond.
 
-Dit tabblad is het hart van uw inhoudscreatie. De eerste en meest kritische stap is het configureren van uw **voorinstellingen**.
+![Stap 2: formaat, achtergrond en naam van de Flow](/img/kb/content-creation-flows/user-guide-automated-image-flow/05-size-background-and-flow-name.jpg)
 
-### **Afdeling: Voorinstelling selecteren**
+### Geef uw Flow een naam
 
-Voorinstellingen zijn visuele verwijzingsafbeeldingen die als instructies voor de AI dienen. Ze bepalen de algemene stijl, verlichting en context voor **elk** product dat binnen deze stroom wordt verwerkt.
+Fozzels stelt een naam voor op basis van uw keuzes, bijvoorbeeld *My Packshot · Main Website · en_US*. Verander die in een naam die u in uw overzicht herkent. Klik op **Suggestie herstellen** om de voorgestelde naam terug te krijgen.
 
-> **De gouden regel: Universaliteit** Aangezien één reeks voorinstellingen wordt gebruikt voor een hele groep producten (bijv. honderden jurken of al het schoeisel), moeten uw selecties **UNIVERSEEL** zijn.
->
-> -   _Voorbeeld:_ Als u een **Product** voorgeset toevoegt met een specifieke blauwe SKU, zou de AI per ongeluk kunnen proberen blauwe details aan elk ander artikel in de stroom toe te voegen. Kies alleen verwijzingen die geschikt zijn voor de volledige productcategorie die u verwerkt.
->
+Klik op **Volgende: kies de producten** om verder te gaan. Klik op **Terug** om terug te gaan naar stap 1.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/FJlYttezkuyQFvSp16LDTSwFhOa5MFopmw.png)
+## Stap 3. Producten
 
-#### 1. Limieten en capaciteit
+In deze stap kiest u welke producten nieuwe afbeeldingen krijgen, welke presets de AI gebruikt en met welke productfoto's de AI werkt.
 
-Boven aan het blok ziet u een teller (bijv. **8/13**).
+### Voor welke producten?
 
--   **Maximale capaciteit:** Dit is afhankelijk van uw gekozen AI-model (bijv. tot **14** voor Gemini Pro en Gemini 3.1 Flash).
+Voegt u geen voorwaarden toe? Dan doen alle producten van de store view mee. Voeg voorwaarden toe om de selectie kleiner te maken. Selecteer bijvoorbeeld een categorie, een merk, een lijst met SKU's of alleen producten met een leeg veld.
 
--   **Samenstelling:** Eén sleuf is altijd gereserveerd voor de hoofdafbeelding van het product dat wordt verwerkt; de resterende sleuven zijn voor uw universele voorinstellingen.
+- **Voorwaarde toevoegen**: kies een veld, een operator (bijvoorbeeld *is een van*) en een waarde.
+- **Voorwaardegroep toevoegen**: combineer meerdere voorwaarden in één groep.
+- **Filterset**: gebruik een opgeslagen set voorwaarden.
+- **Alle voorwaarden / Eén voorwaarde**: een product doet mee als het aan alle voorwaarden voldoet, of als het aan minstens één voorwaarde voldoet.
 
-#### **2. Voorgeset types en bibliotheekzoek**
+Onder de voorwaarden ziet u hoeveel producten voldoen. Bijvoorbeeld: *Een product doet mee als het aan álle voorwaarden voldoet. 1 product voldoet*.
 
-Klik op de knop **"Voegsetset toe"** om een ​​type te kiezen. Gebruik het **filtersysteem** om snel te vinden wat u nodig hebt:
+![Stap 3: de voorwaarden en het blok Producten bekijken](/img/kb/content-creation-flows/user-guide-automated-image-flow/06-conditions-and-browse-products.jpg)
 
--   **Model:** bepaalt de pose en het uiterlijk van de persoon die uw producten draagt. Filter de bibliotheek op geslacht, leeftijd of etniciteit om een ​​look te vinden die uw merk vertegenwoordigt.
+### Producten bekijken (optioneel)
 
--   **Scène:** bepaalt de omgeving (bijv. Studio, straat, interieur). Gebruik categoriefilters om een ​​achtergrond te vinden die de gehele productlinie aanvult.
+**Producten bekijken** toont de producten die aan uw voorwaarden voldoen. Hier kunt u het volgende doen:
 
--   **Product (aanvullende hoeken):** helpt de AI complexe items te begrijpen (bijv. de textuur van stof of de zool van een schoen).
+- **Zoek** een product op naam.
+- **Vink producten aan** om ze over te slaan, of om alleen de aangevinkte producten te gebruiken.
+- **Selecteer een andere bronfoto voor een product.**
 
--   **Zoeken:** Gebruik het catalogusfilter (dat precies zoals het hoofdgedeelte **Catalogus** werkt) om op titel, SKU of categorie te zoeken.
+Zo selecteert u een andere bronfoto:
 
--   **Afbeeldinggeselecteerde:** Zodra u een representatief product hebt gevonden, kunt u **elk van de afbeeldingen** selecteren (bijv. een achteraanzicht of close-up). Markeer gewoon de gewenste afbeelding met een **groen vinkje** en sla op.
+1. Klik op de foto van het product. Het venster **Afbeelding selecteren** toont alle foto's van dat product.
+2. Selecteer de foto's die de AI moet gebruiken.
+3. Klik op **Opslaan**.
 
--   **Afbeelding:** gebruikt voor texturen, logo's of specifieke merkkenmerken.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/UBYhntqBETFRErz_N1DJPPrNu8VI8_uh-A.png)
+Het venster toont ook hoeveel foto's het AI-model per product accepteert. Bijvoorbeeld: *Het model van de flow neemt naast de presets tot 5 foto's per product*. Deze limiet hangt af van het AI-model dat u in stap 2 hebt gekozen.
 
-#### **3. Uw eigen assets uploaden (+ toevoegen)**
+![Het venster Afbeelding selecteren met alle foto's van één product](/img/kb/content-creation-flows/user-guide-automated-image-flow/07-select-image-per-product.png)
 
-Als u uw eigen afbeelding (voor model-, scène- of afbeeldingstypen) via de knop **\+ toevoegen** uploadt, moet u **filterwaarden** aan dat bestand toewijzen.
+:::tip
+Selecteer foto's per product als maar een paar producten een andere foto nodig hebben. Gebruik voor veel producten tegelijk **Welke productfoto's gebruikt de AI?** hieronder.
+:::
 
--   Door uw upload met een label te voorzien (bijv. het scènetype of modelgeslacht opgeven), wordt het bestand door het systeem geïndexeerd. Dit stelt u in staat uw aangepaste assets onmiddellijk in toekomstige stromen via uw privébibliotheek te vinden en opnieuw te gebruiken.
+### Scène en model (uit uw presets)
 
-#### **4. Verwijderen en voltooien**
+Met presets blijven uw afbeeldingen bij alle producten consistent. Klik op **Voorinstelling toevoegen** en kies het soort preset:
 
--   Als u een verwijzing wilt verwijderen, klikt u op het **prullenpictogram** op de voorgeset kaart.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/i37UkovmY_SDzeW_4IjJEJGW6g7337yjEg.png)
+- **Model**: een persoon die het product draagt of vasthoudt.
+- **Scène**: een omgeving of achtergrond.
+- **Product**: een ander product om naast het uwe te tonen.
+- **Afbeelding**: een afbeelding uit uw mediabibliotheek, bijvoorbeeld uw logo.
+- **Gegenereerde media**: een afbeelding die u eerder met Fozzels hebt gemaakt.
 
--   **Belangrijk:** Nadat u voorinstellingen hebt toegevoegd of verwijderd, **MOET** u op de knop **Opslaan** onder aan de pagina klikken. De AI-assistent herkent de bijgewerkte verwijzingsset niet totdat de wijzigingen zijn opgeslagen.
+![Het menu Voorinstelling toevoegen met de soorten presets](/img/kb/content-creation-flows/user-guide-automated-image-flow/08-add-preset.png)
 
-### **Afdeling: Filter en selectieproducten**
+Selecteer een opgeslagen preset uit uw bibliotheek, of maak een nieuwe:
 
-Dit gedeelte stelt u in staat precies de lijst met items te bepalen waarvoor de AI nieuwe afbeeldingen genereert.
+1. Vul een **Naam** in.
+2. Selecteer de **Soort**: wat de afbeelding toont, bijvoorbeeld een model, een achtergrond of een productfoto.
+3. Upload het bestand onder **Media**.
+4. Klik op **Opslaan**.
 
-> **❗ Belangrijk:** Standaard zijn **ALLE** producten uit uw winkel opgenomen wanneer een nieuwe stroom wordt aangemaakt. Het aantal producten dat in de koptekst wordt weergegeven (**Filter en selectieproducten - XX**) is dynamisch en wordt in realtime bijgewerkt naarmate u uw instellingen aanpast.
+![Het venster Nieuwe Afbeelding met de velden Naam, Soort en Media](/img/kb/content-creation-flows/user-guide-automated-image-flow/09-new-image-preset.png)
 
-#### **1. Productkaarten en afbeeldinggeselecteerde**
+### Welke productfoto's gebruikt de AI?
 
-Het blok toont een raster van uw productkaarten.
+De AI gebruikt altijd de **hoofdfoto**. Voeg meer foto's uit de productgalerij toe om de AI meer details te geven. Klik op **Foto 2**, **Foto 3** enzovoort. Een geselecteerde foto heeft een blauw vinkje. Klik nog een keer op de foto om die uit de selectie te halen.
 
--   **Pictogram "stapel afbeeldingen":** Een pictogram in de rechterbovenhoek van een kaart geeft aan dat het product meer dan één afbeelding heeft.
+Uw keuze geldt voor **elk product in de Flow**. Onder elke positie ziet u hoeveel producten daar een foto hebben, bijvoorbeeld *1 van 1 hebben deze*. Heeft een product geen foto op die positie? Dan gebruikt Fozzels de andere geselecteerde foto's van dat product.
 
--   **Kies de basisafbeelding:** Klik op een productkaart om de galerij-pop-up te openen. Selecteer de meest geschikte foto om als "basisafbeelding" voor generatie te dienen (dit is de gereserveerde sleuf die samen met uw voorinstellingen naar de AI wordt verzonden).
+![De productfoto's die de AI gebruikt, met foto 2, 5 en 6 geselecteerd](/img/kb/content-creation-flows/user-guide-automated-image-flow/10-product-photos-the-ai-uses.png)
 
--   Standaard gebruikt het systeem de **eerste** afbeelding uit uw catalogus.
+**Voorbeeld:** Uw Flow heeft 100 producten, en elke galerij heeft dezelfde volgorde. Foto 2 is altijd het vooraanzicht, foto 3 is de achterkant en foto 4 is een close-up. Selecteer deze posities één keer. De AI gebruikt dan dezelfde aanzichten voor alle 100 producten.
 
--   Om deze te wijzigen, selecteert u gewoon een ander foto en klikt u op **opslaan** in de pop-up.
+:::note
+Elk AI-model heeft zijn eigen maximum aantal foto's per product. Uw presets tellen mee voor dit maximum. Heeft een product te veel geselecteerde foto's? Dan toont Fozzels een waarschuwing en laat het de laatste foto's weg.
+:::
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/BsDYOnyD0cPg_dl35r0HT6YgOmKmffLBWQ.png)
+Klik op **Volgende: beeld verrijken** om verder te gaan.
 
-#### 2. Vereisten: Producten met afbeeldingen
+## Stap 4. Beeld verrijken
 
-Producten die **geen afbeeldingen** in uw database hebben, worden automatisch uit dit blok uitgesloten. AI-generatie via stromen vereist een visuele basis om correct te werken.
+Fozzels weet nu welk soort afbeelding u wilt en welke productfoto's het moet gebruiken. In deze stap bouwt u uw prompt op uit blokken. U vertelt de AI wat hetzelfde moet blijven, hoe de afbeelding eruitziet en of u meer afbeeldingen uit dezelfde run wilt.
 
-#### **3. Filters gebruiken (voorwaarden)**
+Elk blok heeft een schakelaar. Zet een blok aan om het aan de prompt toe te voegen. Zet het uit om het weg te laten. Alle blokken zijn optioneel.
 
-Om een ​​bepaalde groep producten te selecteren (bijv. alleen "jurken" van een bepaald merk), gebruikt u het filterblok. De logica werkt identiek aan het hoofdgedeelte **Catalogus**. Alleen producten die aan deze criteria voldoen, blijven in de stroom.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/c_yGlTAqTpbYt9K8gCiBwMDPPLqEkUbqUQ.png)
+### Wat juist moet zijn
 
-#### **4. Handmatig ingesteld beheer**
+Het product zelf komt altijd van de bronfoto. Hier kiest u wat de AI verder goed moet overnemen.
 
-U kunt uw lijst verder verfijnen na het toepassen van filters met de volgende besturingselementen:
+#### Kenmerken waar het beeld mee moet kloppen
 
--   ✅ **Geselecteerde uitsluiten:** Vink de vakjes op specifieke producten aan die u uit de huidge set wilt verwijderen en klik op deze knop.
+De AI krijgt deze productvelden als feiten. Zo kloppen de kleur, het materiaal en de pasvorm met wat u verkoopt. Elk product krijgt zijn eigen waarden.
 
--   ✅ **Alleen geselecteerde opnemen:** Vink specifieke producten aan die u wilt behouden; alle andere worden uit de stroom verwijderd.
+- Fozzels stelt velden voor deze Flow voor, bijvoorbeeld **Product Name**, **Categories** of **Pattern**.
+- Klik op **×** om een veld te verwijderen dat niet belangrijk is voor de afbeelding. Een prompt met alleen relevante velden is duidelijker voor de AI.
+- Klik op **Velden toevoegen** om andere productvelden toe te voegen.
+- Het percentage bij elk veld toont hoeveel van de geselecteerde producten daar een waarde hebben.
+- De gekleurde lijn toont hetzelfde: blauw is gevuld, geel is deels gevuld en grijs is leeg. Fozzels slaat een leeg veld over voor dat product.
 
--   **Knop Vernieuwen:** Als u een fout hebt gemaakt tijdens handmatige selectie, klikt u op **Vernieuwen**. Dit stelt de set opnieuw in op de status die door uw filters is bepaald, en maakt alle handmatige "uitsluiten" of "opnemen" acties ongedaan.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/ekGLld7o3QbwkYFOEmsqTUrlioP8xJlXtA.png)
+#### Details die exact moeten kloppen
 
-#### **5. Dynamische catalogussynchronisatie**
+Vink de details aan die de AI exact van de bronfoto moet overnemen: dezelfde vorm, plek, grootte en tekst. De suggesties zijn **Logo**, **Label**, **Print of patroon**, **Rits en knopen** en **Naden en stiksels**.
 
-Afbeeldingsstromen volgen dezelfde regels als inhoudsstromen:
+![Stap 4: de blokken onder Wat juist moet zijn, met kenmerken en details](/img/kb/content-creation-flows/user-guide-automated-image-flow/11-what-must-be-right.jpg)
 
--   De productset wordt na elke dagelijkse synchronisatiepool vernieuwd.
+Zo voegt u een detail toe dat niet in de lijst staat:
 
--   Dit betekent dat als u een nieuw product aan uw winkel toevoegt dat overeenkomt met de filters die in uw stroom zijn ingesteld, het **automatisch** de volgende dag aan de generatiewachtrij wordt toegevoegd.
+1. Klik onder de suggesties op **Toevoegen**.
+2. Beschrijf het detail, bijvoorbeeld *borduurwerk op de borst*.
+3. Klik op **Toevoegen**.
 
-* * *
+![Het venster Eigen detail toevoegen](/img/kb/content-creation-flows/user-guide-automated-image-flow/12-add-your-own-detail.png)
 
-**⚠️ Herinnering:** controleer altijd het uiteindelijke productaantal voordat u uw stroom opslaat om ervoor te zorgen dat u niet per ongeluk uw hele winkel in plaats van een bepaalde categorie als doel hebt ingesteld.
+### Hoe het beeld eruitziet
 
-### **Afdeling: promptredacteur**
+Deze blokken bepalen de stijl en de compositie. Fozzels onthoudt wat u hier instelt voor uw volgende Flows.
 
-De prompt is de definitieve reeks instructies die u naar de AI stuurt. In Image Flow gebruikt de prompt-redacteur dezelfde geavanceerde logica als Content Flow, waardoor u hooggekwalificeerde visuele omschrijvingen op schaal kunt maken.
+#### Je merkstijl
 
-#### **1. Het principe van universaliteit**
+Dit blok bepaalt het licht, de kleuren en de sfeer. Kies een kant-en-klare stijl: **Warm en natuurlijk**, **Schoon en helder**, **Donker en sfeervol**, **Zacht pastel** of **Editorial**. U kunt de stijl ook in uw eigen woorden beschrijven, bijvoorbeeld *zacht ochtendlicht, gedempte groentinten*. Stel de stijl één keer in. Uw volgende Flows beginnen er dan mee.
 
-Omdat deze prompt wordt toegepast op elk artikel in uw stroom, moet het **MAXIMAAL UNIVERSEEL** zijn.
+#### Positie en ruimte rond het product
 
--   Vermijd handmatige beschrijving van specifieke kleuren of texturen (bijv. schrijf niet "een rode zijden jurk").
+Dit blok bepaalt waar het product in de afbeelding staat. Zonder dit blok beslist de AI.
 
--   Gebruik in plaats daarvan **dynamische attributen** om ervoor te zorgen dat de AI de unieke kenmerken van elk specifiek product nauwkeurig identificeert.
+- **Gecentreerd, ruimte eromheen**
+- **Vult het beeld**
+- **Links, rechts ruimte voor tekst**
+- **Hero: lage hoek, groot**
 
-#### **2. Dynamische attributen gebruiken (slepen en neerzetten)**
+Zet **Exacte ruimte rond het product** aan om elke afbeelding aan elke kant dezelfde marge te geven:
 
-Aan de rechterkant van de redacteur vindt u een lijst met beschikbare **attributen** (bijv. `Kleur`, `Materiaal`, `Merk`, `Producttype`).
+- **5%**: weinig witruimte. Het product vult de afbeelding. Goed voor kleine producten.
+- **10%**: een rustige marge. Goed voor de meeste winkels.
+- **15%**: meer lucht rond het product. Goed voor producten met veel detail.
+- **20%**: veel witruimte. Goed voor lifestylewinkels en voor producten met heel verschillende vormen.
 
--   **Hoe het werkt:** Sleep gewoon een attribuut uit de lijst en zet het rechtstreeks in uw tekst neer.
+**Waarom dit belangrijk is:** AI maakt elke afbeelding een beetje anders. Fozzels meet elke afbeelding daarna op. Het vooraanzicht, het achteraanzicht en elk product hebben dan hetzelfde formaat in uw winkel.
 
--   **Gedetailleerde gids:** U kunt hier meer lezen over de mechanica en mogelijkheden van de drag-and-drop redacteur....
+:::note
+- Fozzels rekent de exacte ruimte als een formaatwijziging.
+- De exacte ruimte werkt alleen met een effen achtergrondkleur uit stap 2. Een achtergrond met een kleurverloop heeft niet één kleur die Fozzels kan meten.
+:::
 
--   **Resultaat:** Wanneer de stroom wordt uitgevoerd, vervangt het systeem automatisch het attribuut (bijv. **Kleur**) met de werkelijke waarde van elke specifieke productkaart. Dit garandeert dat een blauwe jurk blauw wordt weergegeven en een leren jasje met realistische leer textuur wordt weergegeven.
+![De blokken onder Hoe het beeld eruitziet, met merkstijl, positie en exacte ruimte](/img/kb/content-creation-flows/user-guide-automated-image-flow/13-what-the-image-looks-like.jpg)
 
-#### **3. Sjablonen en herbruikbaarheid**
+### Meer beelden uit dezelfde run
 
-Om uw werkstroom te versnellen, gebruikt u de functie **Sjablonen** onder aan de redacteur:
+Standaard maakt een Flow **één afbeelding per product**. Met deze blokken maakt de Flow er meer: andere hoeken of poses, en andere achtergronden.
 
--   **Opslaan als sjabloon:** Zodra u een perfecte prompt hebt gemaakt die goed werkt voor een bepaalde categorie, slaat u deze op voor toekomstig gebruik.
+:::warning
+Controleer het aantal afbeeldingen voordat u verdergaat. Elke extra hoek, pose of scène is een **aparte afbeelding**, en Fozzels rekent elke afbeelding. Het is **geen collage** van meerdere aanzichten in één afbeelding. U controleert en keurt ook elke afbeelding apart goed.
+:::
 
--   **Laden:** importeer snel bestaande sjablonen in nieuwe stromen om visuele consistentie in uw hele winkel te behouden.
+#### Hoeken en poses
 
-#### **4. Attributen (indien ingevuld)**
+Toon hetzelfde product vanuit meer hoeken, of hetzelfde model in dezelfde outfit in meer poses:
 
-Schakel naar het tabblad **Attributen (indien ingevuld)** om precies te zien welke gegevens momenteel beschikbaar zijn voor uw geselecteerde productset. Dit helpt het gebruik van lege tags te voorkomen die kunnen leiden tot inconsistente AI-resultaten.
+- **Voor**: het basisbeeld
+- **Achter**: werkt ook zonder foto van de achterkant
+- **Zij**: profiel, links of rechts
+- **Driekwart**: voorkant en zijkant tegelijk
+- **Van boven**: bovenaanzicht, toont de vorm
+- **Detail van dichtbij**: logo, sluiting, stof
+- **Open of uitgevouwen**: waar mogelijk
+- **Plat gelegd**: plat op een ondergrond
+- **Lopend**: een model in beweging
+- **Zittend**: een model dat zit
 
-* * *
+**De volgorde van de afbeeldingen ligt vast.** Fozzels maakt de afbeeldingen en plaatst ze in uw winkel in de volgorde van de tegels, van Voor tot Zittend. De volgorde waarin u de tegels aanvinkt, maakt niet uit. De eerste aangevinkte tegel in de lijst is het basisbeeld. Elke andere aangevinkte tegel is een extra afbeelding in dezelfde stijl. Uw eigen hoeken en poses komen na deze tegels.
 
-**Pro Tip:** Een hooggekwalificeerde universele prompt moet de **omgeving, verlichting en stemming** beschrijven die door uw voorinstellingen worden bepaald, terwijl de specifieke **productdetails** aan de dynamische attributen zijn overgelaten.
+![De tegels van Hoeken en poses](/img/kb/content-creation-flows/user-guide-automated-image-flow/14-angles-and-poses.png)
 
-**⚠️ Uiteindelijke stap voor tabblad 3:** Klik na het voltooien van uw prompt op de knop **Opslaan**. Deze actie koppelt uw voorinstellingen, productgeselecteerde en promptinstructies aan één functioneel automatisering.
+:::note
+Is de achterkant op geen enkele bronfoto te zien? Dan leidt de AI de achterkant af uit de voorkant en de productgegevens. Controleer deze afbeeldingen goed in de test.
+:::
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/9UcxVcuz2XFcQkCC4qSqfhHb7P0EZOtl3w.png)
+Zo voegt u uw eigen hoek of pose toe:
 
-## **4. Automatisering (tabblad 4)**
+1. Klik op **Voeg je eigen hoek of pose toe**.
+2. Vul een **Naam** in: een korte naam voor de tegel, van maximaal 60 tekens.
+3. Vul een **Beschrijving voor de AI** in, van maximaal 200 tekens. Beschrijf de pose, de camerahoek en de omgeving. Bijvoorbeeld: *het model leunt tegen een muur en kijkt over de schouder*.
+4. Klik op **Toevoegen**.
 
-Het tabblad **Automatisering** dient als de "controle toren" voor uw stroom. Dit is waar u het tempo van inhoudsschepping bepaalt, publicatiebeleidsregels beheert en de generatieproces officieel start.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/FYJ_qkFMdxjFIhXpgfz3GkHZs7AhNpgpwA.png)
+Uw eigen hoek voegt één extra afbeelding per product toe.
 
-### **1. Dagelijkse verwerkingslimieten**
+![Het venster Voeg je eigen hoek of pose toe](/img/kb/content-creation-flows/user-guide-automated-image-flow/15-add-your-own-angle-or-pose.png)
 
--   **Aantal afbeeldingen om per dag te verwerken**: Dit veld bepaalt precies hoeveel producten uit uw geselecteerde set elke 24 uur door de AI worden verwerkt.
+#### Extra scènes
 
--   **Doel**: Dit stelt u in staat uw tokenverbruik te beheren en garandeert een regelmatige, beheersbare verzending van nieuwe visuele inhoud voor uw winkel.
+Dit blok maakt dezelfde afbeelding nog een keer op een andere achtergrond. Elke achtergrond die u selecteert, is een extra afbeelding.
 
-### **2. Automatisering en synchronisatiebeleid**
+- **Studio wit**: strak, voor productpagina's
+- **Studio grijs**: neutraal, zachter contrast
+- **Lifestyle · woonkamer**: huiselijk, warm interieur
 
--   **Strategie handmatige bevestiging**: Om hoge kwaliteit en menselijk toezicht in stand te houden, is **volledig geautomatiseerde synchronisatie naar uw winkel momenteel uitgeschakeld**.
+Kies onder **Toepassen op** de optie **Alleen het eerste beeld** of **Alle hoeken en poses**. De tweede optie vermenigvuldigt het aantal afbeeldingen. Een voorbeeld: 3 hoeken met 2 extra scènes geven 6 extra afbeeldingen per product. Dat zijn in totaal 9 afbeeldingen.
 
--   **Werkstroom**: Hoewel de **generatie** van afbeeldingen automatisch is volgens uw schema, vindt de werkelijke **synchronisatie** (uploaden) van deze afbeeldingen naar uw storefront (Shopify, Magento, enz.) alleen plaats nadat u deze hebt bekeken en goedgekeurd in de **Batch List**.
+![Het blok Extra scènes en het blok Regels](/img/kb/content-creation-flows/user-guide-automated-image-flow/16-extra-scenes-and-rules.jpg)
 
-### **3. De stroom activeren en beheren**
+:::note
+Een Flow maakt maximaal **10 afbeeldingen per product**. Selecteert u meer hoeken en scènes? Dan vraagt Fozzels u om er minder te selecteren.
+:::
 
--   **Schakelaar Actieve stroom**: gelokaliseerd in de rechterbovenhoek, deze schakelaar schakelt de volledige automatiseringslogica voor deze stroom in of uit.
+### Regels
 
--   **De opslaan regel**: Elke wijziging in de status **Actieve stroom** - of u deze voor het eerst aanzet of een oude stroom uitschakelt - **MOET** worden bevestigd door op de knop **Opslaan** te klikken. Als u niet opslaat, keert de schakelaar terug en treden uw wijzigingen niet in werking.
+Fozzels controleert elke afbeelding aan de hand van deze regels voordat de afbeelding naar uw winkel gaat.
 
-### **4. Uitvoeringstrigers**
+De **Fozzels-standaardregels** staan aan voor elke nieuwe Flow:
 
-Zodra de stroom actief is, hebt u twee manieren om generatie in te stellen:
+- Product, logo en labels exact zoals op de bronfoto
+- Geen tekst, watermerk of extra logo
+- Geen extra producten of personen, tenzij gevraagd
+- Kleur en materiaal volgen de productgegevens
+- Het hele product in beeld
+- Realistisch: geen vervormde handen of zwevende delen
 
--   **Plan en sluit**:
+Past een regel niet bij uw afbeeldingen? Vink die regel dan uit. Klik op **Eigen regel toevoegen** om een regel toe te voegen en typ de regel, bijvoorbeeld *toon het product altijd van voren*.
 
--   Deze knop plant de stroom voor automatische uitvoering.
+### Afbeeldingen per product
 
--   **Timing**: generatie start niet onmiddellijk; deze wordt alleen na de volgende **dagelijkse productverzamelingssynchronisatie** (de systeemgebruikersupdate van uw winkelcatalogus) geïnitieerd.
+Onderaan de stap ziet u alle afbeeldingen die de Flow voor elk product maakt. Bijvoorbeeld **Per product maakt deze flow 4 beelden**: Voor, Achter, Zij en Detail van dichtbij.
 
--   **Nu uitvoeren**:
+Fozzels maakt elke afbeelding apart. U keurt elke afbeelding apart goed, en elke afbeelding krijgt een eigen plek in de winkel. Het label naast elke afbeelding toont de plek in de productgalerij. De plekken komen uit uw instellingen in stap 6 en uit uw store view.
 
--   Deze knop verschijnt als aanvullende optie zodra de stroom is geactiveerd.
+![De lijst met afbeeldingen die de Flow per product maakt, met hun plek in de galerij](/img/kb/content-creation-flows/user-guide-automated-image-flow/17-images-per-product.png)
 
--   **Timing**: als u op **Nu uitvoeren** klikt, wordt de dagelijks wachten omzeild en wordt de generatie **onmiddellijk** voor de limiet van de huidge dag gestart.
+### Je prompt
 
--   _Opmerking_: een handmatige run telt mee voor uw dagelijkse quota. De volgende geplande run vindt de volgende dag plaats na de standaard poolsynchronisatie.
+Alle blokken die u instelt, komen samen in de editor **Prompt**. Elk blok is een apart deel met een eigen label, bijvoorbeeld **Achtergrond**, **Merkstijl**, **Compositie en uitsnede**, **Hoeken en poses** en **Beeldregels**. Klik op het tandwiel van een blok om de instellingen te wijzigen. Klik op **×** om een blok te verwijderen.
 
-### **5. Generatielogica en efficiëntie**
+Onder de blokken kunt u uw eigen tekst toevoegen met extra instructies voor de AI. Fozzels vult de woorden tussen dubbele accolades per product in.
 
--   **Beginsel voor eenmalige generatie**: Om dubbele kosten en redundante gegevens te voorkomen, genereert de AI voor een bepaald product slechts **eenmaal** per stroom een ​​nieuwe afbeelding.
+Bij de editor vindt u:
 
--   Als een afbeelding al succesvol voor een product in deze stroom is gegenereerd, slaat het systeem deze in toekomstige cycli over.
+- **Attributen**: alle productvelden van uw winkel. Sorteer ze (bijvoorbeeld op *Meest gevuld*) of zoek, en voeg de velden toe die u nodig hebt.
+- **Snippets**: opgeslagen stukjes prompttekst die u opnieuw kunt gebruiken.
+- **Voorbeeld**: de prompt met de gegevens van een echt product.
+- **Sjablonen**: klik op **Opslaan als sjabloon** om deze prompt te bewaren voor andere Flows. Klik op **Laden** om met een opgeslagen prompt te beginnen.
 
--   **Hergeneraties**: Als u niet tevreden bent met een bepaald resultaat, kunt u handmatig een "hergenering" vanuit de sectie **Batch List** activeren.
+#### Schrijf zelf, of vraag het de AI-Assistent
 
-### **6. Batch List en deactivering**
+U kunt de prompt zelf schrijven: typ uw eigen instructies, voeg attributen toe en voeg uw snippets in. U bepaalt dan elk woord.
 
--   **Batch List**: Klik op deze knop om uw productielogboek te openen. Hier kunt u de status van uw "batches" controleren, AI-resultaten weergeven en de uiteindelijke synchronisatie naar uw winkel uitvoeren.
+U kunt het ook aan de **AI-Assistent** vragen. Die weet wat u in de vorige stappen hebt ingesteld: de Flow, de blokken in uw prompt, de regels, de hoeken en de achtergrond. De tekst die de assistent schrijft, past bij uw instellingen. Een korte vraag in uw eigen woorden is genoeg, bijvoorbeeld:
 
--   **Deactivering**: als de stroom niet langer relevant is of u productie moet pauzeren, zet u de schakelaar **Actieve stroom** op "UIT" en klikt u op **Opslaan**. Dit stopt onmiddellijk het inplannen van verdere generaties.
+> *Ik heb een algemene prompt nodig voor een packshot van een spijkerbroek, zonder model. Houd rekening met de poses en regels die al in de prompt staan.*
 
-**Definitieve herinnering**: Zorg altijd dat uw **dagelijkse limiet** correct is ingesteld voordat u op **Opslaan** klikt. Zodra de stroom actief is, begint het systeem producten voor verwerking in de wachtrij in te plannen volgens uw instellingen.
+De assistent laat uw blokken zoals ze zijn en schrijft de tekst die erna komt. Kies daarna een van deze knoppen:
 
-## **Batch List**
+- **Toevoegen**: voeg de tekst toe aan het einde van uw prompt.
+- **Op de cursor**: voeg de tekst in op de plek van uw cursor.
+- **Alles vervangen**: vervang uw hele prompt door de tekst.
+- **Kopiëren**: kopieer de tekst naar uw klembord.
 
-De **Batch List** is uw hub voor kwaliteitscontrole en moderatie. Elke stroomuitvoering (of deze nu automatisch of handmatig via de knop _Nu uitvoeren_ is) maakt een nieuw batchitem in de lijst aan de linkerkant.
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/LIJVpWk3sHHmcIRCOQIvCJACgNLRBBIHRw.png)
+Onder **Notes** legt de assistent uit waar hij rekening mee hield, bijvoorbeeld met uw regels.
 
-### **1. Navigatie en controle**
+![De prompteditor met de AI-Assistent](/img/kb/content-creation-flows/user-guide-automated-image-flow/18-prompt-editor-with-ai-assistant.jpg)
 
--   **Batch zijbalk**: Het linkerpaneel toont alle uitvoeringen georganiseerd op datum en het aantal verwerkte producten (`Aantal`).
+:::tip
+Lees de prompt voordat u verdergaat. U ziet het resultaat in de volgende stap, wanneer u de prompt op echte producten test.
+:::
 
--   **Voortgangsbalk**: Een kleurgecodeerde schaal in de rechterbovenhoek geeft een visuele status van de batch: groen voor voltooid, geel voor in uitvoering en grijs voor wachting.
+Klik op **Volgende: testen op echte producten** om verder te gaan.
 
--   **Automatisch vernieuwen**: U kunt de functie `Vernieuwen elke X s` inschakelen om de pagina automatisch bij te werken terwijl de AI wordt verwerkt.
+## Stap 5. Testen
 
-### **2. Werken met resultaten (afbeeldingsvoltooiingslijst)**
+Test uw Flow op echte producten uit uw selectie voordat u hem start. Voor elk product ziet u de bronfoto naast de nieuwe afbeeldingen, één voor elke hoek of scène. Zo kent u het resultaat voordat de Flow uw hele catalogus verwerkt.
 
-De hoofdtabel aan de rechterkant toont de resultaten voor elk specifiek product:
+### Kies testproducten
 
--   **Miniatuur**: De originele productfoto die als basis wordt gebruikt.
+Onder **Testproducten** ziet u de producten die u kunt testen. De producten die u eerder hebt getest, staan bovenaan. Wilt u nog een product toevoegen? Zoek dan in uw selectie op naam of SKU. U kunt maximaal **10 producten** testen.
 
--   **SKU**: De product-ID met een directe koppeling naar de pagina in het beheer van uw winkel.
+:::note
+- **Een test kost tokens.** Als Fozzels de prijs kent, toont het de prijs, bijvoorbeeld *Eén product testen kost ongeveer € 0,32*.
+- **U houdt de testafbeeldingen.** Fozzels zet elke testafbeelding in de batchlijst van de Flow. U kunt de afbeelding goedkeuren en in uw winkel gebruiken. Zo betaalt u niet twee keer voor hetzelfde product.
+:::
 
--   **Resultaten**: De gegenereerde afbeelding. Als u de muiscursor over de foto houdt, verschijnen snel actieknoppen:
+![Stap 5: de lijst met testproducten](/img/kb/content-creation-flows/user-guide-automated-image-flow/19-test-products.jpg)
 
-    -   **Weergeven (oogpictogram)**: Opent het gedetailleerde inspectievenster.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/PExqbyx61jYHouA1Q6gS-Quy1Ea-rWQ9Iw.png)
+### Voer de test uit
 
-    -   **Download (pijlpictogram)**: Slaat het bestand rechtstreeks op uw apparaat op.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/a8L2H8t07YmOsC9exAXCkS0ORMRCAR9ANA.png)
+- Klik naast een product op **Test** om één product te testen.
+- Klik op **Alles testen** om alle producten in de lijst te testen.
+- Klik op **×** om een product uit de lijst te verwijderen.
 
-    -   **Synchroniseer (vinkjepictogram)**: Stuurt deze specifieke foto onmiddellijk naar uw website.
-        ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/JnEq8veB5PUb88yklirTqpIJncbmCmtUNw.png)
+Terwijl Fozzels de afbeeldingen maakt, toont elke tegel *Beeld wordt gemaakt…*. Elke tegel heeft de naam van de hoek of pose, bijvoorbeeld **Voor**, **Achter**, **Zij** en **Detail van dichtbij**. De volgorde is dezelfde als in stap 4.
 
-### **3. Inspectie en analyse (voltooiingsweergave)**
+Een teller bovenaan het venster toont uw voortgang, bijvoorbeeld *1 van 1 getest*.
 
-Als u op **Weergeven** klikt, opent een venster voor definitieve verificatie:
+![Stap 5: Fozzels maakt de testafbeeldingen](/img/kb/content-creation-flows/user-guide-automated-image-flow/20-creating-images.jpg)
 
--   **Linkerpaneel**: Toont het uiteindelijke hooggekwalificeerde resultaat.
+### Controleer de resultaten
 
--   **Rechterpaneel**: Bevat een kolom met alle invoergegevens. De eerste afbeelding is altijd de originele productfoto, gevolgd door een schuifbare feed van alle gebruikte voorinstellingen (modelverwijzingen, achtergronden, enz.).
+Zijn de afbeeldingen klaar? Vergelijk elke afbeelding dan met de bronfoto.
 
--   **Voltooiingsopties**: Het teal "oog" pictogram in de kolom `Acties` opent een pop-up met technische metagegevens: het specifieke AI-model, resolutie en de volledige uiteindelijke prompt met dynamische attributen al ingevuld.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/AgSQKU_4s6dTTRl2n8Uh7u8u__XcDx23FA.png)
+![De testresultaten: de bronfoto naast de nieuwe afbeeldingen](/img/kb/content-creation-flows/user-guide-automated-image-flow/21-test-results.jpg)
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/fy3a6eQD7I0VTvO9a0bMe2FSSrBLMGe4_A.png)
+Onder elke afbeelding vindt u drie knoppen:
 
-### **4. Aanpassingen en hergenering**
+- **Opnieuw maken** (ronde pijl): maak deze afbeelding opnieuw.
+- **Goedkeuren** (✓): de afbeelding is goed.
+- **Afwijzen** (✗): de afbeelding is niet goed.
 
-Als u niet tevreden bent met een resultaat, gebruikt u het pictogram **Regenereren** (cirkelvormige pijl):
+![De knoppen Opnieuw maken, Goedkeuren en Afwijzen onder een afbeelding](/img/kb/content-creation-flows/user-guide-automated-image-flow/23-test-image-buttons.png)
 
--   **Bewerking**: U kunt de prompttekst wijzigen of nieuwe attributen toevoegen via drag & drop specifiek voor die SKU.
+Zo maakt u een afbeelding opnieuw:
 
--   **Geen limieten**: U kunt een afbeelding zo vaak als nodig opnieuw genereren totdat u het gewenste resultaat bereikt.
+1. Klik op de ronde pijl onder de afbeelding.
+2. Beschrijf wat er moet veranderen, bijvoorbeeld *minder schaduw, het logo groter, een warmer licht*. Laat het veld leeg om de Flow te gebruiken zoals die nu is.
+3. Klik op **Opnieuw maken**.
 
--   **⚠️ Belangrijk**: Een nieuwe generatie **verwijdert permanent** de vorige versie van de afbeelding.
-    ![](/img/kb/content-creation-flows/user-guide-automated-image-flow/CEgHxH_y3eClyY2jxcXg1pAUpocdbFQwbQ.png)
+Fozzels voegt uw opmerking alleen toe aan de prompt van deze afbeelding.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/ipoM6y0fgh9G7Rpm1mmCt7mWXvyDn2JikQ.png)
+![Het venster Dit beeld opnieuw maken](/img/kb/content-creation-flows/user-guide-automated-image-flow/22-create-this-image-again.png)
 
-### **5. Winkel Synchronisatie**
+Klik op **Opnieuw** om het hele product nog een keer te testen. Klik op **Inklappen** om de afbeeldingen te verbergen.
 
-Aangezien volledige automatisering momenteel is uitgeschakeld om kwaliteit te garanderen, beslist u wanneer u inhoud publiceert:
+:::tip
+Met een opmerking verbetert u snel één afbeelding. Helpt dezelfde opmerking bij meerdere afbeeldingen? Voeg die dan toe aan de prompt in stap 4. Elk product krijgt die dan.
+:::
 
--   **Individueel**: Klik direct op de afbeelding in de kolom `Resultaten` op de knop met vinkje.
+### Bekijk een afbeelding in detail
 
--   **Status**: Tot publicatie zal de kolom `Gesynchroniseerd op` de status `Wacht op resultaatbevestiging` weergeven.
+Klik op een afbeelding om die groot te openen. Bovenaan ziet u de hoek en het product, bijvoorbeeld *Voor · 5-pocket wide leg jeans | Cellma · 1 van 4*.
 
--   **⚠️ Waarschuwing**: Synchronisatie is **onomkeerbaar -** het kan niet worden geannuleerd zodra het is gestart.
+- **Alleen de afbeelding / Naast de bronfoto**: bekijk de nieuwe afbeelding apart, of naast de bronfoto. Hebt u een afbeelding opnieuw gemaakt? Dan kunt u die ook vergelijken met de vorige versie.
+- **Pijlen en miniaturen**: ga naar de andere afbeeldingen van dit product.
+- **Goedkeuren / Afwijzen**: beslis hier over de afbeelding.
+- **Wat moet er veranderen? (optioneel)** en **Opnieuw maken**: vertel de AI wat er moet veranderen en maak de afbeelding opnieuw.
+- **Prompt van [hoek]**: de exacte prompt die de AI voor deze afbeelding kreeg, met de productgegevens ingevuld. Ga naar stap 4 om de prompt voor alle producten te wijzigen.
 
-![](/img/kb/content-creation-flows/user-guide-automated-image-flow/c9uHBa_kSFHkR_YXg2rBCu-uOXq4xMWgVw.png)
+![De grote weergave van een afbeelding met de knoppen en de prompt](/img/kb/content-creation-flows/user-guide-automated-image-flow/24-image-viewer.jpg)
 
-### **Veel sterkte en veel plezier bij het creëren!**
+:::tip
+Is een afbeelding anders dan u had verwacht? Lees dan eerst de prompt. U ziet precies welke instructies de AI kreeg.
+:::
 
-Gefeliciteerd! U bent nu volledig uitgerust om **Fozzels Image Flow** onder de knie te krijgen. Dit is uw ruimte om ideeën in slechts een paar klikken in hooggekwalificeerde visuele inhoud om te zetten.
+### Na de test
 
-## **Bekijk de gedetailleerde instructies in de video**
+Onderaan ziet u een samenvatting, bijvoorbeeld *1 van 1 producten getest*.
+
+- **Bent u tevreden met de afbeeldingen?** Keur de afbeeldingen goed die u in uw winkel wilt, of ga door naar het starten. Afbeeldingen die u niet hebt goedgekeurd, wachten in de beoordeling van de Flow.
+- **Bent u niet tevreden met de afbeeldingen?** Ga terug naar **stap 4**, wijzig de prompt en test opnieuw.
+
+Klik op **Volgende: starten** om verder te gaan. Klik op **Test overslaan** om zonder test te starten. We raden u aan om eerst een paar producten te testen, vooral als u veel afbeeldingen per product maakt.
+
+## Stap 6. Starten
+
+De laatste stap toont wat uw Flow gaat doen. Controleer alles, bepaal hoe de Flow loopt en start hem. U kunt alle instellingen later wijzigen.
+
+### Samenvatting
+
+De **Samenvatting** toont uw keuzes uit de vorige stappen:
+
+- De naam van de Flow en de winkel
+- Het soort afbeelding en het aantal afbeeldingen per product
+- De bronfoto's en de producten
+- De bouwblokken en het AI-model
+- Het aantal afbeeldingen dat u hebt getest
+
+Klik op **wijzigen** naast de regel om iets te veranderen. U gaat dan meteen naar die stap. Klik op **bekijken** naast *Test* om uw testafbeeldingen opnieuw te zien.
+
+![Stap 6: de Samenvatting en het blok Wat er gaat gebeuren](/img/kb/content-creation-flows/user-guide-automated-image-flow/25-summary-and-what-will-happen.jpg)
+
+### Wat er gaat gebeuren
+
+Rechts legt Fozzels uit wat er na het starten gebeurt, bijvoorbeeld:
+
+1. Vanaf de volgende ronde maakt Fozzels 1 product per dag, tot alle producten klaar zijn.
+2. Elk beeld wacht op de flowpagina op jouw goedkeuring, de bronfoto naast het nieuwe.
+3. Goedgekeurde beelden komen in de galerij, na je eigen foto's.
+
+Daaronder ziet u een **schatting** van de kosten: het aantal afbeeldingen en de verwachte prijs. Hebt u de Flow getest? Dan komt de prijs per afbeelding uit de kosten van uw testafbeeldingen. Fozzels toont extra kosten apart, zoals de exacte ruimte rond het product.
+
+### Hoe de flow loopt
+
+#### Hoeveel producten per dag?
+
+Kies **10**, **25** of **50 per dag**, of typ uw eigen aantal. Fozzels toont hoeveel dagen het nodig heeft voor alle producten in de Flow. Nieuwe producten die aan uw voorwaarden voldoen, voegt Fozzels automatisch toe.
+
+:::tip
+Kies een aantal dat u kunt controleren. Elk product krijgt alle afbeeldingen van de Flow. Met 4 afbeeldingen per product en 25 producten per dag krijgt u elke dag 100 nieuwe afbeeldingen om te controleren.
+:::
+
+#### Wie keurt de beelden goed?
+
+Elke afbeelding wacht op de Flow-pagina op uw akkoord voordat die naar uw winkel gaat.
+
+### Geavanceerde instellingen
+
+Open **Geavanceerde instellingen (bestandsnaam, formaat, rollen, zichtbaarheid, bestemmingen)** voor meer controle. Fozzels heeft deze al ingesteld. U hebt ze dus alleen nodig voor speciale wensen.
+
+#### Bestandsnaam voor gepushte en gedownloade afbeeldingen
+
+Stel de bestandsnaam in zonder de extensie. De standaard is `{name}_{generation_id}`:
+
+- `{name}`: de productnaam.
+- `{generation_id}`: het Fozzels-ID van de afbeelding.
+- De code van een attribuut, bijvoorbeeld `{color}`. Selecteer een attribuut onder **Attribuut aan de bestandsnaam toevoegen** om het in te voegen.
+
+U kunt letters, cijfers, spaties, `_` en `-` gebruiken. Fozzels verandert de naam in kleine letters en verandert spaties in `-`.
+
+:::note
+De naam van een afbeelding die naar uw winkel gaat, eindigt altijd op `_{generation_id}`. Daaraan herkent Fozzels zijn eigen afbeeldingen. In ZIP-downloads gebruikt Fozzels de naam zoals die is. Bestanden met dezelfde naam krijgen `_01`, `_02` enzovoort.
+:::
+
+#### Bestemmingen
+
+Bestemmingen zijn de plekken waar goedgekeurde afbeeldingen naartoe gaan: uw winkel, andere winkels van u, FTP-servers, of meerdere tegelijk. Uw winkel uit stap 1 staat standaard aan. Klik op **Bestemming toevoegen** om nog een bestemming toe te voegen.
+
+![De geavanceerde instellingen met de bestandsnaam, de bestemmingen en de afbeeldingspositie](/img/kb/content-creation-flows/user-guide-automated-image-flow/26-advanced-settings.png)
+
+:::note
+Niet elk platform ondersteunt elke optie hieronder. Fozzels toont alleen de opties die uw platform ondersteunt.
+:::
+
+#### Afbeeldingspositie in winkel
+
+Dit is de positie van de afbeeldingen in de productgalerij. Een lager nummer komt eerder: **1** is de eerste (uitgelichte) afbeelding. De standaard, **101**, plaatst de afbeeldingen na de afbeeldingen die uw winkel zelf beheert.
+
+Deze optie werkt voor **Magento 2, Shopify, WooCommerce, VTEX, KatanaPIM en NextChapter**.
+
+- In **Shopify** kiest u een plek: eerste, 2 tot 10, of laatste. Shopify heeft één galerij per product. U kunt de positie dus niet per variant instellen.
+- Op andere platforms bepaalt het platform waar het nieuwe afbeeldingen plaatst.
+
+#### Afbeeldingsrollen in winkel
+
+Kies welke rollen de afbeeldingen in uw winkel krijgen, bijvoorbeeld **Base**, **Thumbnail**, **Small** of **Swatch**. Deze optie werkt alleen voor **Magento 2**.
+
+#### Meer opties
+
+- **Gepushte afbeeldingen verbergen op de productpagina**: Fozzels voegt de afbeeldingen toe aan het product, maar uw klanten zien ze niet. *Alleen Magento 2.*
+- **Afbeeldingen ook opslaan als standaard voor alle store views**: Fozzels slaat de afbeeldingen op voor het hele product, niet alleen voor de store view van deze Flow. *Alleen Magento 2.*
+- **Bronafbeelding vervangen in plaats van een nieuwe toe te voegen**: de nieuwe afbeelding komt op de plek van de bronfoto. Fozzels **verwijdert dan de bronfoto uit uw winkel**. *Magento 2 en NextChapter.* Zie de details hieronder.
+- **Product opnieuw verwerken wanneer de bronafbeelding verandert**: verandert de originele foto in uw winkel? Dan maakt Fozzels nieuwe afbeeldingen voor dat product. *Magento 2 en NextChapter.*
+
+![De afbeeldingspositie, de afbeeldingsrollen en de andere opties](/img/kb/content-creation-flows/user-guide-automated-image-flow/27-position-roles-and-options.png)
+
+#### De bronafbeelding vervangen
+
+Met **Bronafbeelding vervangen in plaats van een nieuwe toe te voegen** komt de nieuwe afbeelding op de plek van de bronfoto:
+
+- In **Magento 2** krijgt die dezelfde positie, hetzelfde label, dezelfde rollen en dezelfde zichtbaarheid als de bronfoto.
+- In **NextChapter** krijgt die dezelfde positie en de ALT-teksten van alle talen.
+
+U kunt deze optie alleen gebruiken als duidelijk is welke foto de nieuwe afbeelding vervangt. De Flow moet **alleen de hoofdfoto** als bron gebruiken en **één afbeelding per product** maken. In alle andere gevallen voegt Fozzels de nieuwe afbeeldingen toe.
+
+:::warning
+Maak een kopie van uw originele foto's voordat u deze optie gebruikt. Fozzels verwijdert de vervangen bronfoto uit uw winkel.
+:::
+
+#### AI-label in het bestand
+
+Elke gegenereerde afbeelding krijgt in de metadata een label "door AI gegenereerd", zoals de EU AI Act vereist.
+
+- **Automatisch (aanbevolen)**: Fozzels selecteert *Echte foto, bewerkt met AI* als het de afbeelding van een foto heeft gemaakt (product, model of scène). In andere gevallen selecteert het *Gemaakt door AI*.
+- **Gemaakt door AI** of **Echte foto, bewerkt met AI**: Fozzels gebruikt altijd dit label.
+
+![De lijst AI-label in het bestand met de opties](/img/kb/content-creation-flows/user-guide-automated-image-flow/28-ai-label-in-the-file.png)
+
+#### Afbeeldingsgrootte en bestandsformaat
+
+Zet dit aan om elke gegenereerde afbeelding een exacte breedte en hoogte te geven. U kunt ook het bestandsformaat en de kwaliteit wijzigen. Fozzels rekent dit per afbeelding en toont de prijs naast de titel. Fozzels bewaart de originele afbeelding.
+
+1. Selecteer een **Opgeslagen instelling**, of klik op **Nieuwe instelling**.
+2. Vul een naam in voor de instelling.
+3. Vul de **Breedte** en de **Hoogte** in pixels in. Wilt u alleen het bestandsformaat wijzigen? Vink dan **Het oorspronkelijke formaat behouden** aan.
+4. Vink **Bijsnijden om te vullen** aan om het hele formaat te vullen en de randen die uitsteken af te snijden. Zonder deze optie past de hele afbeelding binnen het formaat.
+5. Selecteer het **Bestandsformaat** (bijvoorbeeld JPEG) en de **Kwaliteit** in %.
+6. Klik op **Instelling opslaan**.
+
+Het **Voorbeeld van formaat wijzigen** toont het resultaat: grootte, schaal, uitsnede en bestandsformaat. Klik op **Bewerken** om een opgeslagen instelling te wijzigen. Fozzels toont of andere Flows de instelling gebruiken.
+
+:::note
+JPEG heeft geen transparantie. Transparante delen worden dus wit.
+:::
+
+![Het blok Afbeeldingsgrootte en bestandsformaat met een opgeslagen instelling](/img/kb/content-creation-flows/user-guide-automated-image-flow/29-image-size-and-format.png)
+
+![Het venster Nieuwe instelling met grootte, bestandsformaat en kwaliteit](/img/kb/content-creation-flows/user-guide-automated-image-flow/30-new-size-setting.png)
+
+### Start uw Flow
+
+Klopt alles? Klik dan op **Flow starten**. Fozzels begint bij de volgende run. U vindt de afbeeldingen op de Flow-pagina zodra ze klaar zijn om te controleren.
+
+Bent u nog niet klaar? Klik dan op **Opslaan als concept**. Wilt u later verdergaan? Open dan de Flow-pagina en klik op **Instelling voortzetten**.
+
+## De Flow-pagina
+
+Na het starten gaat u naar de Flow-pagina. Hier volgt u de voortgang, controleert u de nieuwe afbeeldingen en wijzigt u de instellingen.
+
+### Bovenaan
+
+- De **Naam van de flow** en de status, bijvoorbeeld **Actief**. Klik op het potlood om de naam te wijzigen.
+- Een korte samenvatting: winkel, soort afbeelding, aantal afbeeldingen per product en AI-model.
+- **Nu uitvoeren**: start de Flow nu. U hoeft niet op de volgende run te wachten.
+- **Testen**: test de Flow opnieuw op producten, zoals in stap 5.
+
+Daaronder ziet u drie kaarten:
+
+- **Nu te doen**: hoeveel afbeeldingen op uw goedkeuring wachten, bijvoorbeeld *4 afbeeldingen wachten op uw goedkeuring*. Ze gaan pas naar uw winkel na uw akkoord. Klik op **Afbeeldingen beoordelen** om te beginnen.
+- **Volgende run**: wanneer de Flow de volgende keer loopt (bijvoorbeeld *Morgen*) en hoeveel producten hij per dag verwerkt.
+- **Tot nu toe gemaakt**: het aantal afbeeldingen en producten dat klaar is.
+
+De balk **Voortgang** toont hoeveel afbeeldingen zijn goedgekeurd, op goedkeuring wachten, zijn afgewezen of niet gemaakt, en nog gemaakt moeten worden.
+
+![De Flow-pagina met de drie kaarten, de balk Voortgang en het tabblad Instellingen](/img/kb/content-creation-flows/user-guide-automated-image-flow/31-flow-page.jpg)
+
+### Tabblad Afbeeldingen: controleer uw afbeeldingen
+
+Hier bepaalt u welke afbeeldingen naar uw winkel gaan. Gebruik de filters **Wacht op u**, **Goedgekeurd** en **Alle**.
+
+Elke kaart toont het product, de SKU en de hoek (bijvoorbeeld *000001 · Detail van dichtbij*). De kaart toont ook de status (bijvoorbeeld **Te beoordelen**), de bronfoto en de nieuwe afbeelding. Onder elke afbeelding vindt u:
+
+- **Goedkeuren**: de afbeelding gaat naar uw winkel, naar de plek die u in de Flow hebt ingesteld.
+- **Opnieuw maken**: maak de afbeelding opnieuw. U kunt een opmerking toevoegen over wat er moet veranderen.
+- **Afwijzen**: de afbeelding gaat niet naar uw winkel.
+- **Groot weergeven**: open de afbeelding in een grote weergave, naast de bronfoto en met de prompt.
+
+![Het tabblad Afbeeldingen met afbeeldingen die op controle wachten](/img/kb/content-creation-flows/user-guide-automated-image-flow/32-images-tab.jpg)
+
+:::note
+Goedgekeurde afbeeldingen gaan automatisch naar uw winkel. Wilt u een afbeelding verwijderen die al in uw winkel staat? Verwijder die dan in de winkel zelf. Als u de afbeelding in Fozzels afwijst, blijft die in uw winkel staan.
+:::
+
+### Tabblad Instellingen: controleer en wijzig de Flow
+
+Het tabblad **Instellingen** toont alles wat de Flow doet, in dezelfde volgorde als de wizard. Klik naast een onderdeel op **Wijzigen** om het te bewerken.
+
+- **Meer beelden uit dezelfde run** toont de afbeeldingen per product en hun plek in de galerij. Hebt u in stap 6 een positie ingesteld? Dan krijgen de afbeeldingen de volgende plekken op rij. Een voorbeeld: met positie 7 gaan vier afbeeldingen naar plek 7, 8, 9 en 10.
+- **Wat de AI leest** toont de volledige prompt die Fozzels voor elk product verstuurt: alle blokken en uw eigen tekst. Onder **Daarna, voor elk beeld** ziet u de extra instructie voor elke hoek.
+
+Rechts ziet u:
+
+- **Status**: zet de Flow aan of uit. Staat de Flow uit, dan maakt hij niets.
+- **Voortgang** en de **schatting** van de kosten.
+- **AI-model**: het model, het gebruik en het formaat van de afbeelding. Klik op **Wijzigen** om een ander model te gebruiken.
+- Hoe de Flow loopt: de producten per dag, de bestandsnaam, en of de Flow opnieuw loopt als de bronfoto verandert.
+- **Waar de beelden terechtkomen**: de plek in uw winkel, de afbeeldingsrollen, het formaat en bestandstype, en het AI-label.
+
+![Het tabblad Instellingen met de onderdelen van de Flow](/img/kb/content-creation-flows/user-guide-automated-image-flow/33-settings-tab.jpg)
+
+![Het onderdeel Wat de AI leest met de volledige prompt](/img/kb/content-creation-flows/user-guide-automated-image-flow/34-what-the-ai-reads.jpg)
+
+### Tabblad Geschiedenis
+
+Het tabblad **Geschiedenis** toont elke run van de Flow. Voor elke run ziet u hoeveel afbeeldingen Fozzels heeft gemaakt, hoeveel u er hebt goedgekeurd en afgewezen, en of de run klaar is.
+
+## Gemaakte media (batchlijst)
+
+Klik op de Flow-pagina op **Gemaakte media** om de batchlijst te openen. Die toont alle afbeeldingen van de Flow op één plek, met hun status.
+
+### Status van uw afbeeldingen
+
+Vier kaarten bovenaan tonen hoeveel afbeeldingen elke status hebben:
+
+- **Te beoordelen**: u moet ze nog controleren.
+- **Goedgekeurd**: klaar, maar nog niet in uw winkel.
+- **In de shop**: live in uw winkel.
+- **Mislukt**: ze hebben uw aandacht nodig.
+
+Onder **Afbeelding Voltooiingslijst** kunt u de afbeeldingen op status filteren: **Alle**, **Te beoordelen**, **Goedgekeurd**, **In shop**, **Mislukt** of **Wordt gemaakt**. Elke afbeelding heeft een gekleurde stip voor de status. De legenda onder de lijst legt de kleuren uit.
+
+U kunt de lijst op drie manieren bekijken: **Beoordelen**, **Producten** en **Galerij**.
+
+### Weergave Producten
+
+Deze weergave heeft één rij per product en één kolom voor elke afbeelding van de Flow, bijvoorbeeld *Voor*, *Achter*, *Zij* en *Detail van dichtbij*. U ziet ook:
+
+- De productnaam en de SKU. Klik op de pijl naast de SKU om het product in uw winkel te openen.
+- De AI-aanbieder.
+- **Beoordeling**: hoeveel afbeeldingen van het product zijn goedgekeurd en hoeveel er nog wachten, bijvoorbeeld *0/4 goedgekeurd · 4 te beoordelen*.
+- **Uitgevoerd op**: wanneer Fozzels de afbeeldingen heeft gemaakt.
+- **Gesynchroniseerd op**: hoeveel afbeeldingen in uw winkel staan, bijvoorbeeld *0 van 4*.
+- De knop **Beoordelen**: controleer de afbeeldingen van dat product.
+
+Gebruik de filters boven de kolommen om te zoeken op naam, SKU of datum. Gebruik **Acties** om iets voor meerdere geselecteerde producten tegelijk te doen. Gebruik **Kolomzichtbaarheid** om kolommen te verbergen.
+
+![Gemaakte media: de weergave Producten](/img/kb/content-creation-flows/user-guide-automated-image-flow/35-created-media-products-view.jpg)
+
+### Weergave Galerij
+
+Deze weergave toont alle afbeeldingen als kaarten, met het product, de hoek en de status.
+
+![Gemaakte media: de weergave Galerij](/img/kb/content-creation-flows/user-guide-automated-image-flow/36-created-media-gallery-view.jpg)
+
+Het wolkpictogram toont waar Fozzels een afbeelding naartoe heeft gestuurd. Het getal op het pictogram toont hoeveel bestemmingen de afbeelding hebben, bijvoorbeeld *1* of *0/1*. Beweeg uw muis over het pictogram om de bestemming en de leverstatus te zien:
+
+- *Geleverd*, met de datum en tijd.
+- *Wacht*, als de afbeelding met de volgende geplande run wordt verstuurd.
+
+![Een afbeelding die Fozzels aan de winkel heeft geleverd](/img/kb/content-creation-flows/user-guide-automated-image-flow/37-delivered-to-the-shop.png)
+
+![Een afbeelding die op de volgende geplande run wacht](/img/kb/content-creation-flows/user-guide-automated-image-flow/38-waiting-for-the-next-run.png)
+
+### Weergave Beoordelen
+
+Dit is de snelste manier om te controleren. U ziet één product tegelijk, afbeelding voor afbeelding.
+
+- Links toont de **Beoordelingslijst** de producten met hun voortgang, bijvoorbeeld *0/4*.
+- In het midden ziet u de nieuwe afbeelding met de status, de hoek en de achtergrond, bijvoorbeeld *Voor · Originele achtergrond*.
+- Rechts toont **Origineel** de bronfoto's die de AI heeft gebruikt.
+- Gebruik de pijlen (**Afbeelding 1 van 4**) of de miniaturen onderaan om door de afbeeldingen van het product te gaan.
+
+![De weergave Beoordelen met de nieuwe afbeelding, de originele foto's en de knoppen](/img/kb/content-creation-flows/user-guide-automated-image-flow/39-review-view.jpg)
+
+Voor elke afbeelding ziet u:
+
+- **Versies**: de stappen die de afbeelding heeft doorlopen, bijvoorbeeld *Origineel → Gelijke ruimte rond het product → Gemarkeerd als door AI gegenereerd*.
+- **Bestemmingen**: waar de afbeelding naartoe gaat en de status, bijvoorbeeld *wacht*.
+- **Positie**, **Rollen** en **Verbergen op productpagina**: wijzig de plek in de galerij, de afbeeldingsrollen en de zichtbaarheid, alleen voor deze afbeelding. **Rollen** en **Verbergen op productpagina** zijn beschikbaar voor Magento 2.
+
+Beslis daarna:
+
+- **Goedkeuren**: de afbeelding gaat naar uw winkel. Wilt u alle andere afbeeldingen van het product goedkeuren die nog wachten? Klik dan op **Alle resterende goedkeuren**.
+- **Afwijzen**: de afbeelding gaat niet naar uw winkel. U kunt ook een goedgekeurde afbeelding afwijzen, als die nog niet in uw winkel staat.
+- **Opnieuw maken**: maak een afgewezen afbeelding opnieuw. Zie het volgende onderdeel.
+
+![Goedgekeurde afbeeldingen in de weergave Beoordelen](/img/kb/content-creation-flows/user-guide-automated-image-flow/40-approved-images.png)
+
+![Een afgewezen afbeelding met de knop Opnieuw maken](/img/kb/content-creation-flows/user-guide-automated-image-flow/41-rejected-image-regenerate.png)
+
+Als u alles hebt gecontroleerd, ziet u *Niets meer te beoordelen in deze batch*. Klik op **Alle producten tonen** om de volledige lijst weer te zien.
+
+![De melding Niets meer te beoordelen in deze batch](/img/kb/content-creation-flows/user-guide-automated-image-flow/42-nothing-left-to-review.jpg)
+
+:::note
+Fozzels stuurt goedgekeurde afbeeldingen met de volgende geplande run naar uw winkel, binnen ongeveer 10 minuten. Tot dan is de status *Goedgekeurd* en toont het wolkpictogram *0/1*. Na de levering verandert de status in *In shop*.
+:::
+
+### Een afbeelding opnieuw maken met andere instellingen
+
+In de batchlijst doet **Opnieuw maken** meer dan dezelfde knop in de test. U kunt alle instellingen voor deze ene afbeelding wijzigen. Er opent een venster met deze stappen:
+
+1. **Welk AI-model?**
+2. **Welke achtergrond?**
+3. **Scène en model**
+4. **Welke productfoto's gebruikt de AI?**
+5. **Je prompt**
+
+Het venster begint met de instellingen die Fozzels het laatst voor de afbeelding heeft gebruikt. Wijzig wat u nodig hebt, bijvoorbeeld het AI-model, de bronfoto's, de presets of de prompt. Klik daarna op **Opnieuw maken**.
+
+:::note
+Uw wijzigingen gelden alleen voor deze afbeelding. De Flow houdt zijn eigen instellingen. Wilt u de wijziging voor elk product? Wijzig die dan ook in de instellingen van de Flow.
+:::
+
+![Opnieuw maken: de stap met het AI-model](/img/kb/content-creation-flows/user-guide-automated-image-flow/43-regenerate-ai-model.jpg)
+
+![Opnieuw maken: de productfoto's en de prompt](/img/kb/content-creation-flows/user-guide-automated-image-flow/44-regenerate-photos-and-prompt.jpg)
