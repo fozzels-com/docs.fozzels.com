@@ -3,15 +3,15 @@ title: "Nieuw in Fozzels: december 2026, deel 1"
 sidebar_position: 22
 slug: /fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1
 description: >-
-  Een nieuwe Image Flow met meerdere hoeken per product, AI-modellen naast
-  elkaar in de stap Test, branchesjablonen, Jane leest uw pdf's, Nano Banana 3,
-  Gemini 4 Neon en GPT-6.3 Astra.
+  Een nieuwe Image Flow met meerdere hoeken per product, afbeeldingen die u in
+  uw prompt noemt, AI-modellen naast elkaar in de stap Test, branchesjablonen,
+  Jane leest uw pdf's, Nano Banana 3, Gemini 4 Neon en GPT-6.3 Astra.
 whats_new:
   released_at: 2026-12-15
   items:
     - area: 'Overzicht'
       title: 'December 2026, deel 1: elke hoek, één Flow'
-      body: 'Een nieuwe Image Flow, AI-modellen naast elkaar, branchesjablonen, Jane leest uw pdf''s en drie nieuwe AI-modellen. Dit is er nieuw.'
+      body: 'Een nieuwe Image Flow, afbeeldingen die u in uw prompt noemt, AI-modellen naast elkaar, branchesjablonen, Jane leest uw pdf''s en nieuwe AI-modellen. Dit is er nieuw.'
       image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/01-cover.jpg
     - tag: new
       area: 'Image Flows'
@@ -23,6 +23,11 @@ whats_new:
       title: 'Eén afbeelding goedkeuren, afkeuren of opnieuw maken'
       body: 'In de stap Test en in de batchlijst ziet u de bronfoto naast elke afbeelding. Geef een opmerking en maak één afbeelding opnieuw.'
       image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/05-test-results.jpg
+    - tag: new
+      area: 'Image & Video Flows'
+      title: 'Vertel de AI welke afbeelding wat is'
+      body: 'Noem uw productfoto, model en scène in de prompt. Zo houdt de AI uw echte product. Voor Flows die u al hebt, hoeft u niets te doen.'
+      image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/02b-tell-the-ai-which-picture.png
     - tag: new
       area: 'Content Flows'
       title: 'Vergelijk tot 3 AI-modellen'
@@ -62,11 +67,12 @@ whats_new:
 
 ![Nieuw in Fozzels, december 2026, deel 1: elke hoek, één Flow](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/01-cover.jpg)
 
-Deze update brengt een nieuwe Image Flow. U stelt hem één keer in, en Fozzels maakt een complete set productafbeeldingen uit elke hoek die u nodig hebt. Niets gaat naar uw winkel voordat u het goedkeurt. U kunt ook AI-modellen vergelijken voordat u een Flow start, uw merkprofiel beginnen met een branchesjabloon, met Jane snippets maken van elke handleiding en drie nieuwe AI-modellen gebruiken.
+Deze update brengt een helemaal nieuwe Image Flow. U stelt hem één keer in, en Fozzels maakt een complete set productafbeeldingen uit elke hoek die u nodig hebt. Niets gaat naar uw winkel voordat u het goedkeurt. In elke image flow en video flow kunt u de AI nu ook vertellen welke afbeelding het product, het model en de scène is. Zo houdt de AI uw echte product. Verder kunt u AI-modellen vergelijken voordat u een Flow start, uw merkprofiel beginnen met een branchesjabloon, met Jane snippets maken van elke handleiding en drie nieuwe AI-modellen gebruiken.
 
-**Hoogtepunten**
+## Hoogtepunten
 
 - **Een nieuwe Image Flow:** soorten afbeeldingen, meerdere hoeken en scènes per product in één keer, en een nieuwe manier om te controleren.
+- **Vertel de AI welke afbeelding wat is:** noem uw productfoto, model en scène in de prompt. Zo houdt de AI uw echte product.
 - **AI-modellen vergelijken:** test tot 3 modellen naast elkaar in de stap Test, met een score voor elke tekst.
 - **Branchesjablonen:** begin uw merkprofiel met een kant-en-klare rol, doelgroep en toon.
 - **Jane leest uw pdf's:** maak van elke handleiding snippets die u in uw prompts kunt gebruiken.
@@ -83,9 +89,9 @@ Image Flow heeft een nieuwe wizard. Stel een Flow één keer in, in zes stappen,
 
 ![Stap 2 van de nieuwe Image Flow: kies het soort afbeelding](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03-kinds-of-image.jpg)
 
-- **Soorten afbeeldingen.** Begin met *Change background*, *Packshot*, *Lifestyle or mood*, *Packshot to AI model*, *Detail or close-up*, *Colour variant*, *Social or banner*, of beschrijf zelf wat u wilt. Elke kaart toont een voorbeeld van voor en na. Uw keuze bepaalt de juiste bouwstenen en het juiste formaat.
+- **Soorten afbeeldingen.** Begin met Change background, Packshot, Lifestyle or mood, Packshot to AI model, Detail or close-up, Colour variant, Social or banner, of beschrijf zelf wat u wilt. Elke kaart toont een voorbeeld van voor en na. Uw keuze bepaalt de juiste bouwstenen en het juiste formaat.
 - **Meerdere afbeeldingen per product in één keer.** Kies hoeken en poses, bijvoorbeeld voorkant, achterkant, zijkant en close-up, en extra scènes. Elke keuze wordt een aparte afbeelding, geen collage. U krijgt maximaal 10 afbeeldingen per product.
-- **Hetzelfde formaat in elke afbeelding.** Fozzels houdt evenveel ruimte rond het product. Het vooraanzicht, het achteraanzicht en elk product hebben dan hetzelfde formaat in uw winkel.
+- **Hetzelfde formaat in elke afbeelding.** Fozzels houdt precies evenveel ruimte rond het product. Het vooraanzicht, het achteraanzicht en elk product hebben dan hetzelfde formaat in uw winkel.
 - **Eén keuze van foto's voor alle producten.** Kies één keer welke galerijfoto's de AI gebruikt, bijvoorbeeld foto 2 voor de voorkant en foto 3 voor de achterkant. U kunt de foto's ook per product kiezen.
 - **Testen met de bronfoto naast elke afbeelding.** Keur een afbeelding goed of af, of maak één afbeelding opnieuw met een opmerking over wat er moet veranderen. Testafbeeldingen blijven in de Flow. Zo betaalt u niet twee keer voor hetzelfde product.
 - **Een nieuwe Flow-pagina en batchlijst.** Controleer afbeelding voor afbeelding en zie waar Fozzels elke afbeelding heeft afgeleverd. Maak één afbeelding opnieuw met een ander AI-model, andere foto's of een andere prompt.
@@ -99,6 +105,25 @@ Image Flow heeft een nieuwe wizard. Stel een Flow één keer in, in zes stappen,
 
 Lees de volledige handleiding: [4.5.1. Gebruikershandleiding: Geautomatiseerde afbeeldingsstroom](/content-creation-flows/user-guide-automated-image-flow).
 
+### Vertel de AI welke afbeelding wat is
+
+Een image flow of video flow stuurt de AI meerdere afbeeldingen: uw productfoto's en uw presets, zoals een model of een scène. Tot nu toe moest de AI raden welke afbeelding het product liet zien. Soms gebruikte de AI de productfoto alleen als losse hint. Dan maakte de AI een product dat er alleen op leek.
+
+![Vertel de AI welke afbeelding wat is: uw prompt met voorwaarden, en wat de AI krijgt voor het product met de echte foto's, de scène en het model](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/02b-tell-the-ai-which-picture.png)
+
+Nu kunt u de afbeeldingen in uw prompt noemen. Dat werkt op dezelfde manier als een attribuut toevoegen:
+
+1. Open de prompt van uw image flow of video flow.
+2. Klik in de groep **Pictures** op een foto of preset, sleep die naar de tekst of typ `/`.
+3. Schrijf uw prompt eromheen, bijvoorbeeld: *"Zet het product uit [Photo 1] op het model uit [Model] in de scène uit [Scene]."*
+
+Goed om te weten:
+
+- **Geen werk voor Flows die u al hebt.** Fozzels vertelt de AI nu in elke image flow en video flow welke afbeelding het product, het model en de scène is. Flows die u met de wizard hebt gemaakt, noemen hun afbeeldingen zelf.
+- **Alleen als een product de afbeelding heeft.** Klik in de prompt op een afbeelding en kies **Only when the product has this picture**. Een zin over *Photo 3* verschijnt dan alleen bij producten die een derde foto hebben.
+- **Makkelijk te controleren.** Het voorbeeld toont de echte foto's van het voorbeeldproduct. De expertweergave toont de afbeeldingen als [Photo 1], [Model].
+- **Grok Imagine Video 1.5** maakt video's met referentieafbeeldingen in maximaal 720p. Flows die met 1080p zijn opgeslagen, gebruiken nu 720p. U betaalt daarvoor de prijs van 720p.
+
 ## Content Flows
 
 ### AI-modellen vergelijken in de stap Test
@@ -107,18 +132,17 @@ Weet u niet welk AI-model de beste teksten voor uw producten schrijft? Test tot 
 
 <video controls muted playsInline preload="metadata" width="100%" title="AI-modellen vergelijken in de stap Test" poster="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png" src="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4"></video>
 
-1. Klik in de stap **Test** van de Flow-wizard op **Compare with another model**.
-2. Kies een provider (OpenAI, Anthropic, xAI of Google) en een model. Labels zoals *Recommended*, *New*, *Balanced* en *Most capable* helpen u kiezen.
-3. Voeg op dezelfde manier een derde model toe als u dat wilt.
-4. Klik op **Test all**. Fozzels schrijft de teksten met elk model en toont ze naast uw huidige tekst.
+1. Klik in de stap Test van de Flow-wizard op **Compare with another model**.
+2. Kies een provider (OpenAI, Anthropic, xAI of Google) en een model. Labels zoals *Recommended*, *New*, *Balanced* en *Most capable* helpen u kiezen. Wilt u een derde model? Voeg dat op dezelfde manier toe.
+3. Klik op **Test all**. Fozzels schrijft de teksten met elk model en toont ze naast uw huidige tekst.
 
-Onder de teksten geeft Fozzels elke versie een score van 0 tot 100: één totaalscore, en één score voor SEO, GEO, AI readability en Conversion. Elke score heeft een korte uitleg. Fozzels toont ook hoeveel beter of slechter de tekst is dan uw huidige tekst. De versie met de hoogste totaalscore krijgt het label **Best**. Fozzels geeft alleen een score voor de bouwstenen die in uw Flow aanstaan.
+Onder de teksten geeft Fozzels elke versie een score van 0 tot 100: één totaalscore, en één score voor SEO, GEO, AI readability en Conversion. Elke score heeft een korte uitleg en toont hoeveel beter of slechter de tekst is dan uw huidige tekst. De hoogste totaalscore krijgt het label **Best**. Fozzels geeft alleen een score voor de bouwstenen die in uw Flow aanstaan.
 
 Vindt u de tekst van een model goed? Klik dan boven die tekst op **Use this model**. Uw Flow gebruikt vanaf dan dat model.
 
 ### Begin met een branchesjabloon
 
-U hoeft niet met lege velden te beginnen. Klik in de stap **Main prompt** van de Flow-wizard op **Start from an industry template**. Kies de branche die het best bij uw winkel past, bijvoorbeeld *Electronics*, *Home & garden* of *B2B*. U kunt kiezen uit 8 branches.
+Begin niet met lege velden. Klik in de stap Main prompt van de Flow-wizard op **Start from an industry template** en kies de branche die het best bij uw winkel past, bijvoorbeeld Electronics, Home & garden of B2B. U kunt kiezen uit 8 branches.
 
 ![Branchesjablonen: klik op Start from an industry template, kies uw branche en uw blokken worden ingevuld](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/07-industry-templates.png)
 
@@ -126,29 +150,29 @@ Fozzels bewaart de rol, de doelgroep en de toon van het sjabloon als uw eigen ve
 
 ### Fozzels suggestions
 
-Weet u niet wat u moet schrijven? Klik op **Fozzels suggestions** in een van deze blokken: *Role of the AI*, *Target audience*, *Tone of voice*, *Do not mention* of *Writing rules · Fozzels standard*. Fozzels AI bekijkt de producten in de selectie van uw Flow en stelt een paar opties voor. Klik op een optie om die aan te passen en op te slaan. U vindt de knop in de Flow-wizard en in de instellingen van uw merkprofiel.
+Weet u niet wat u moet schrijven? Klik op **Fozzels suggestions** in het blok Role of the AI, Target audience, Tone of voice, Do not mention of Writing rules · Fozzels standard. Fozzels AI bekijkt de producten in de selectie van uw Flow en stelt een paar opties voor. Klik op een optie om die aan te passen en op te slaan. U vindt de knop in de Flow-wizard en in de instellingen van uw merkprofiel.
 
 ![Fozzels suggestions voor het blok Target audience](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/08-fozzels-suggestions.png)
 
 ### Lege velden houden uw synchronisatie niet meer tegen
 
-In een Flow die veel attributen tegelijk schrijft, kon één leeg veld alle attributen tegenhouden. Een voorbeeld: uw Flow schrijft 8 attributen voor een product. Zeven attributen zijn goed, maar de AI laat er één leeg, omdat het veld niet bij dit product past. Fozzels markeerde het lege resultaat als verdacht. De synchronisatie van het hele product wachtte dan, met alle 8 attributen.
+In een Flow die meerdere attributen tegelijk schrijft, kon één leeg veld alles tegenhouden. Een voorbeeld: uw Flow schrijft 8 attributen voor een product. Zeven attributen zijn goed, maar de AI laat er één leeg, bijvoorbeeld een veld dat niet bij dit product past. Fozzels markeerde het lege resultaat als verdacht. De synchronisatie van het hele product wachtte dan, met alle 8 attributen.
 
 Nu beslist u dit per attribuut. Zet **This field may be empty** aan voor een attribuut dat niet bij elk product past.
 
 ![De instelling This field may be empty bij een attribuut](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/09-field-may-be-empty.png)
 
-Komt dit attribuut leeg terug? Dan doet Fozzels het volgende:
+Een lege waarde voor dat attribuut:
 
-- het markeert het attribuut niet als verdacht;
-- het genereert het attribuut niet opnieuw;
-- het stopt de synchronisatie van de andere attributen niet.
+- wordt niet als verdacht gemarkeerd;
+- wordt niet opnieuw gegenereerd;
+- houdt de synchronisatie van de andere attributen niet tegen.
 
-De waarde in uw winkel verandert niet. De instelling is beschikbaar voor elk attribuut in de Flow, maar niet voor het hoofdattribuut.
+De waarde in uw winkel verandert niet. De instelling is beschikbaar voor elk attribuut in de Flow, behalve het hoofdattribuut.
 
 ### Woorden of tekens voor de lengte
 
-Het blok **Length** heeft nu een schakelaar **Words / Characters**. Stel de lengte van een metatitel of metabeschrijving in tekens in. Zoekmachines tellen de lengte ook in tekens.
+Het blok Length heeft nu een schakelaar Words / Characters. Stel de lengte van een metatitel of metabeschrijving in tekens in. Zoekmachines meten de lengte ook in tekens.
 
 ### Opslaan in elke stap van de wizard
 
@@ -156,7 +180,7 @@ Klik op **Save** om de wijzigingen in uw prompt te bewaren. U hoeft niet eerst n
 
 ### My snippets
 
-Al uw snippets hebben nu een eigen pagina: **Settings → Resources → My snippets**. U ziet alle snippets op één plek, met hun type, hun integratie en de Flows die ze gebruiken. Klik op **New snippet** om een snippet te maken. U kunt een snippet bewerken of verwijderen zonder een Flow te openen. Wijzigt u een snippet? Dan geldt de wijziging voor elke prompt die de snippet gebruikt.
+Al uw snippets hebben nu een eigen pagina: **Settings → Resources → My snippets**. U ziet alle snippets op één plek, met hun type, hun integratie en de Flows die ze gebruiken. Maak een snippet met **New snippet**. U kunt een snippet bewerken of verwijderen zonder een Flow te openen. Wijzigt u een snippet? Dan geldt de wijziging voor elke prompt die de snippet gebruikt.
 
 ![De pagina My snippets met alle snippets, hun type en waar ze worden gebruikt](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/10-my-snippets.png)
 
@@ -170,13 +194,7 @@ Klik op de paperclip in de chat met Jane en upload een pdf, bijvoorbeeld uw huis
 
 ### Maak snippets van elke handleiding
 
-Dit werkt met alle documenten: een merkhandleiding, een onderhoudsgids of retourregels.
-
-1. Klik op **Save the instructions from [file] to my account**. Jane leest het document en stelt snippets voor, bijvoorbeeld voor structuur, lengte, zoekwoorden en andere instructies.
-2. Controleer de snippets en pas aan wat u wilt.
-3. Klik op **Save to my account**.
-
-De snippets staan daarna in uw lijst en zijn klaar voor elke Flow. U hoeft het document niet opnieuw te uploaden.
+Dit werkt met elk document: een merkhandleiding, een onderhoudsgids of retourregels. Klik op **Save the instructions from [file] to my account**. Jane leest het document en stelt snippets voor, bijvoorbeeld voor structuur, lengte, zoekwoorden en andere instructies. Controleer ze, pas aan wat u wilt en klik op **Save to my account**. De snippets staan daarna in uw lijst en zijn klaar voor elke Flow. U hoeft het document dus niet opnieuw te uploaden.
 
 U kunt Jane ook vragen om één korte snippet uit een document. Voeg die toe aan uw prompt met **Add** of **At cursor**.
 
@@ -204,24 +222,22 @@ GPT-6.3 Astra vervangt GPT-6.2 Astra. Het model is beter en sneller, voor dezelf
 
 ### Een afbeeldingsbron koppelen op elk gedeeld attribuut
 
-De productfoto's gebruiken niet altijd dezelfde sleutel als uw winkel. Nu kunt u een afbeeldingsbron, bijvoorbeeld een CSV-bestand, aan uw winkel koppelen op elk attribuut dat ze delen, niet alleen op SKU.
+Uw productfoto's gebruiken niet altijd dezelfde sleutel als uw winkel. Nu kunt u een afbeeldingsbron, bijvoorbeeld een CSV-bestand, aan uw winkel koppelen op elk attribuut dat ze delen, niet alleen op SKU.
 
-Een voorbeeld: uw foto's staan in een CSV-bestand. Elke rij is een fotonummer, met het artikelnummer van het product waar de foto bij hoort. Uw producten staan in Shopware, met de SKU als hoofdsleutel en het artikelnummer als attribuut. Koppel het CSV-bestand aan Shopware, en koppel de kolom met het artikelnummer in het CSV-bestand aan het artikelnummer in Shopware. Fozzels voegt elke foto dan toe aan de galerij van het juiste product.
+Een voorbeeld: uw foto's staan in een CSV-bestand. Elke rij is een fotonummer, met het artikelnummer van het product waar de foto bij hoort. Uw producten staan in Shopware, met de SKU als hoofdsleutel en het artikelnummer als attribuut. Koppel het CSV-bestand aan Shopware, en koppel de kolom met het artikelnummer in het CSV-bestand aan het artikelnummer in Shopware. Elke foto komt dan in de galerij van het juiste product.
 
 ### Barcodes van Shopify-varianten
 
-Fozzels importeert nu de barcode (EAN/GTIN) van uw Shopify-varianten. U kunt die in uw prompts gebruiken.
+Fozzels importeert nu de barcode (EAN/GTIN) van uw Shopify-varianten. Zo kunt u die in uw prompts gebruiken.
 
 ## Oplossingen
 
-- **Scherpe miniaturen voor Shopware.** Productafbeeldingen in de stap **Test** zijn niet meer korrelig.
+- **Scherpe miniaturen voor Shopware.** Productafbeeldingen in de stap Test zijn niet meer korrelig.
 - **Voorbeeld van video's.** Grote bronafbeeldingen passen nu in het voorbeeldvenster.
 - **Promptsjablonen.** U kunt uw opgeslagen promptsjablonen weer laden in de wizard.
-- **Chats met de AI-assistent.** Verwijdert u een chat terwijl de Flow-wizard open is? Dan opent de wizard niet meer zijn pop-up **Save**.
-- **Minder onterechte "verdachte" resultaten.** Fozzels markeert FAQ-vragen zoals "Hoe kies ik de juiste maat?" niet meer als zelfpraat van de AI. Fozzels verwijdert nu ook een extra sluitende HTML-tag aan het einde van een tekst. Eerder hield deze tag de tekst tegen.
+- **Chats met de AI-assistent.** Verwijdert u een chat terwijl de Flow-wizard open is? Dan opent de pop-up Save van de wizard niet meer.
+- **Minder onterechte "verdachte" resultaten.** Fozzels markeert FAQ-vragen zoals "Hoe kies ik de juiste maat?" niet meer als zelfpraat van de AI. Een extra sluitende HTML-tag aan het einde van een tekst wordt nu verwijderd. Eerder hield deze tag de tekst tegen.
 
-## Van het Fozzels-team
-
-Bedankt dat u Fozzels gebruikt, en bedankt voor alle ideeën die u met ons deelt. Veel van deze updates begonnen als uw verzoek. Hebt u een wens of een vraag? Vertel het aan Jane in de app of stuur een e-mail naar support@fozzels.com.
+Van het Fozzels-team
 
 ![Hebt u een idee? Vertel het aan Jane in de app of stuur een e-mail naar support@fozzels.com](/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/13-share-your-idea.png)
