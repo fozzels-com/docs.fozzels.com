@@ -27,6 +27,8 @@ whats_new:
       area: 'Content Flows'
       title: 'Bis zu 3 KI-Modelle vergleichen'
       body: 'Klicken Sie im Schritt Test auf Compare with another model. Fozzels bewertet jeden Text für SEO, GEO, AI readability und Conversion.'
+      video: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4
+      image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png
     - tag: new
       area: 'Content Flows'
       title: 'Mit einer Branchenvorlage starten'
@@ -102,6 +104,8 @@ Lesen Sie die vollständige Anleitung: [4.5.1. Benutzerhandbuch: Automatisierter
 ### KI-Modelle im Schritt Test vergleichen
 
 Wissen Sie nicht, welches KI-Modell die besten Texte für Ihre Produkte schreibt? Testen Sie bis zu 3 Modelle mit denselben Produkten und sehen Sie die Ergebnisse nebeneinander.
+
+<video controls muted playsInline preload="metadata" width="100%" title="KI-Modelle im Schritt Test vergleichen" poster="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png" src="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4"></video>
 
 1. Klicken Sie im Schritt **Test** des Flow-Assistenten auf **Compare with another model**.
 2. Wählen Sie einen Anbieter (OpenAI, Anthropic, xAI oder Google) und ein Modell. Labels wie *Recommended*, *New*, *Balanced* und *Most capable* helfen Ihnen bei der Wahl.

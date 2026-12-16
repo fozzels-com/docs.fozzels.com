@@ -27,6 +27,8 @@ whats_new:
       area: 'Content Flows'
       title: 'Vergelijk tot 3 AI-modellen'
       body: 'Klik in de stap Test op Compare with another model. Fozzels geeft elke tekst een score voor SEO, GEO, AI readability en Conversion.'
+      video: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4
+      image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png
     - tag: new
       area: 'Content Flows'
       title: 'Begin met een branchesjabloon'
@@ -102,6 +104,8 @@ Lees de volledige handleiding: [4.5.1. Gebruikershandleiding: Geautomatiseerde a
 ### AI-modellen vergelijken in de stap Test
 
 Weet u niet welk AI-model de beste teksten voor uw producten schrijft? Test tot 3 modellen op dezelfde producten en bekijk de resultaten naast elkaar.
+
+<video controls muted playsInline preload="metadata" width="100%" title="AI-modellen vergelijken in de stap Test" poster="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png" src="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4"></video>
 
 1. Klik in de stap **Test** van de Flow-wizard op **Compare with another model**.
 2. Kies een provider (OpenAI, Anthropic, xAI of Google) en een model. Labels zoals *Recommended*, *New*, *Balanced* en *Most capable* helpen u kiezen.

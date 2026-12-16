@@ -27,6 +27,8 @@ whats_new:
       area: 'Content Flow'
       title: 'Confronti fino a 3 modelli di IA'
       body: 'Nel passaggio Test, clicchi su Compare with another model. Fozzels dà un punteggio a ogni testo per SEO, GEO, AI readability e Conversion.'
+      video: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4
+      image: /img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png
     - tag: new
       area: 'Content Flow'
       title: 'Parta da un modello di settore'
@@ -102,6 +104,8 @@ Legga la guida completa: [4.5.1. Guida utente: flusso di immagini automatizzato]
 ### Confronti i modelli di IA nel passaggio Test
 
 Non sa quale modello di IA scrive i testi migliori per i Suoi prodotti? Testi fino a 3 modelli sugli stessi prodotti e veda i risultati affiancati.
+
+<video controls muted playsInline preload="metadata" width="100%" title="Confronti i modelli di IA nel passaggio Test" poster="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.png" src="/img/kb/fozzels-releases-updates/whats-new-in-fozzels-december-2026-part-1/03b-compare-ai-models.mp4"></video>
 
 1. Nel passaggio **Test** della procedura guidata del Flow, clicchi su **Compare with another model**.
 2. Scelga un provider (OpenAI, Anthropic, xAI o Google) e un modello. Etichette come *Recommended*, *New*, *Balanced* e *Most capable* La aiutano a scegliere.
