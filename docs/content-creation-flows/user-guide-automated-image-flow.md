@@ -28,7 +28,7 @@ Nothing goes to your shop without your approval. Every image waits for your OK f
 
 ## Step 1. Store
 
-Go to **Image Flows** and click **Create a new flow**. The wizard opens.
+Go to **Image Flows** and click **New Image Flow**. The wizard opens.
 
 In the first step, you choose where the images are for. Everything that you set up after this applies to this combination.
 

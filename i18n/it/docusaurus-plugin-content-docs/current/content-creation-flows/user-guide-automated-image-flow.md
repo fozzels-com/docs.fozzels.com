@@ -28,7 +28,7 @@ Nulla va al Suo negozio senza la Sua approvazione. Ogni immagine attende prima i
 
 ## Passaggio 1. Negozio
 
-Vada su **Flussi di immagini** e clicchi su **Create a new flow**. Si apre la procedura guidata.
+Vada su **Flussi di immagini** e clicchi su **Nuovo flusso Immagine**. Si apre la procedura guidata.
 
 Nel primo passaggio sceglie a che cosa servono le immagini. Tutto ciò che imposta dopo vale per questa combinazione.
 

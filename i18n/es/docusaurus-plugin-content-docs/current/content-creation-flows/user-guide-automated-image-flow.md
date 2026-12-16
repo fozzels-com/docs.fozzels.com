@@ -28,7 +28,7 @@ Nada llega a su tienda sin su aprobación. Cada imagen espera primero su visto b
 
 ## Paso 1. Tienda
 
-Vaya a **Flujos de Imagen** y haga clic en **Create a new flow**. Se abre el asistente.
+Vaya a **Flujos de Imagen** y haga clic en **Nuevo Flujo de Imagen**. Se abre el asistente.
 
 En el primer paso, elija para dónde son las imágenes. Todo lo que configure después se aplica a esta combinación.
 

@@ -28,7 +28,7 @@ Nada vai para a sua loja sem a sua aprovação. Cada imagem espera primeiro o se
 
 ## Etapa 1. Loja
 
-Vá para **Fluxos de Imagem** e clique em **Create a new flow**. O assistente abre.
+Vá para **Fluxos de Imagem** e clique em **Novo fluxo de Imagem**. O assistente abre.
 
 Na primeira etapa, você escolhe para onde vão as imagens. Tudo o que você configurar depois vale para essa combinação.
 

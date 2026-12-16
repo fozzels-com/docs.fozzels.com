@@ -31,7 +31,7 @@ Nichts geht ohne Ihre Freigabe in Ihren Shop. Jedes Bild wartet zuerst auf Ihr O
 
 ## Schritt 1. Shop
 
-Gehen Sie zu **Bild-Flows** und klicken Sie auf **Create a new flow**. Der Assistent öffnet sich.
+Gehen Sie zu **Bild-Flows** und klicken Sie auf **Neuer Bild-Flow**. Der Assistent öffnet sich.
 
 Im ersten Schritt wählen Sie, wofür die Bilder bestimmt sind. Alles, was Sie danach einrichten, gilt für diese Kombination.
 

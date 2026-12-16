@@ -31,7 +31,7 @@ Niets gaat naar uw winkel zonder uw goedkeuring. Elke afbeelding wacht eerst op 
 
 ## Stap 1. Winkel
 
-Ga naar **Afbeelding Flows** en klik op **Create a new flow**. De wizard opent.
+Ga naar **Afbeelding Flows** en klik op **Nieuwe Afbeelding Flow**. De wizard opent.
 
 In de eerste stap kiest u voor welke winkel de afbeeldingen zijn. Alles wat u hierna instelt, geldt voor deze combinatie.
 

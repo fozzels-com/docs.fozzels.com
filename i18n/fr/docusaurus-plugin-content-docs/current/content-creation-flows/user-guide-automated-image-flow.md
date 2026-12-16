@@ -30,7 +30,7 @@ Rien ne part vers votre boutique sans votre accord. Chaque image attend d'abord 
 
 ## Étape 1. Store
 
-Allez dans **Image Flows** et cliquez sur **Create a new flow**. L'assistant s'ouvre.
+Allez dans **Image Flows** et cliquez sur **New Image Flow**. L'assistant s'ouvre.
 
 Dans la première étape, vous choisissez à quoi les images sont destinées. Tout ce que vous configurez ensuite s'applique à cette combinaison.
 
